@@ -1,0 +1,2327 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GREATER REGIONS IN UGANDA | Events, Ticketing, Social Connections &amp; Lugogo Cricket</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- QR Code Generator Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            charcoal: '#121318',
+            cardbg: '#181a22',
+            gold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            },
+            emerald: {
+              400: '#34d399',
+              500: '#10b981',
+              600: '#059669',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #09090b;
+      color: #f8fafc;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+    .glass-panel {
+      background: rgba(24, 26, 34, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .gold-gradient {
+      background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 50%, #d97706 100%);
+    }
+    .festive-gradient {
+      background: linear-gradient(135deg, #e11d48 0%, #f59e0b 50%, #10b981 100%);
+    }
+    .uganda-ribbon {
+      background: linear-gradient(90deg, #000000 0%, #000000 16.6%, #fcdc04 16.6%, #fcdc04 33.3%, #d90000 33.3%, #d90000 50%, #000000 50%, #000000 66.6%, #fcdc04 66.6%, #fcdc04 83.3%, #d90000 83.3%, #d90000 100%);
+    }
+    @keyframes festivePulse {
+      0%, 100% { opacity: 0.25; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.03); }
+    }
+    .festive-glow {
+      animation: festivePulse 5s ease-in-out infinite;
+    }
+    .ticket-perforation {
+      position: relative;
+    }
+    .ticket-perforation::before,
+    .ticket-perforation::after {
+      content: '';
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      background-color: #09090b;
+      border-radius: 9999px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 10;
+    }
+    .ticket-perforation::before {
+      left: -12px;
+    }
+    .ticket-perforation::after {
+      right: -12px;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #f59e0b;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-24 md:pb-12 selection:bg-amber-500 selection:text-black">
+
+  <!-- Uganda National Colors Top Accent Bar -->
+  <div class="uganda-ribbon h-1.5 w-full sticky top-0 z-50"></div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-5 right-4 left-4 md:left-auto md:w-96 z-[100] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- Sticky Header Navigation -->
+  <header class="sticky top-1.5 z-40 glass-panel border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <div onclick="navigateTo('discover')" class="flex items-center gap-3 cursor-pointer group min-w-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl gold-gradient flex items-center justify-center text-black font-black text-xl shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform shrink-0">
+          <i class="fa-solid fa-crown"></i>
+        </div>
+        <div class="min-w-0">
+          <h1 class="font-display font-bold text-sm sm:text-lg tracking-tight text-white leading-none truncate">
+            GREATER REGIONS <span class="text-amber-400">IN UGANDA</span>
+          </h1>
+          <p class="text-[10px] sm:text-xs text-zinc-400 mt-0.5 truncate">Events, Ticketing, Social Connections &amp; Lugogo Cricket</p>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-1 bg-zinc-900/85 p-1.5 rounded-2xl border border-white/5">
+        <button onclick="navigateTo('discover')" data-nav="discover" class="nav-btn px-3.5 py-2 rounded-xl text-xs font-bold transition-all bg-amber-500 text-black">
+          <i class="fa-solid fa-compass mr-1.5"></i>Discover
+        </button>
+        <button onclick="navigateTo('meetups')" data-nav="meetups" class="nav-btn px-3.5 py-2 rounded-xl text-xs font-medium text-zinc-300 hover:text-white transition-all">
+          <i class="fa-solid fa-heart mr-1.5 text-rose-400"></i>Meetups
+        </button>
+        <button onclick="navigateTo('cricket')" data-nav="cricket" class="nav-btn px-3.5 py-2 rounded-xl text-xs font-medium text-zinc-300 hover:text-white transition-all">
+          <i class="fa-solid fa-baseball-bat-ball mr-1.5 text-emerald-400"></i>Lugogo Cricket
+        </button>
+        <button onclick="navigateTo('create')" data-nav="create" class="nav-btn px-3.5 py-2 rounded-xl text-xs font-medium text-zinc-300 hover:text-white transition-all">
+          <i class="fa-solid fa-plus-circle mr-1.5 text-amber-400"></i>Create Event
+        </button>
+        <button onclick="navigateTo('tickets')" data-nav="tickets" class="nav-btn px-3.5 py-2 rounded-xl text-xs font-medium text-zinc-300 hover:text-white transition-all relative">
+          <i class="fa-solid fa-ticket mr-1.5 text-emerald-400"></i>My Tickets
+          <span id="nav-ticket-badge" class="hidden ml-1.5 px-1.5 py-0.5 text-[10px] font-bold bg-emerald-500 text-black rounded-full">0</span>
+        </button>
+      </nav>
+
+      <!-- User Auth / Profile Action -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button onclick="navigateTo('cricket')" class="lg:hidden px-2.5 py-2 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold flex items-center gap-1.5">
+          <i class="fa-solid fa-baseball-bat-ball"></i>
+          <span>Lugogo</span>
+        </button>
+        <button id="auth-header-btn" onclick="openAuthModal()" class="px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 border border-white/10 text-xs sm:text-sm font-semibold text-white flex items-center gap-2 transition-all">
+          <i class="fa-solid fa-user-circle text-amber-400 text-base"></i>
+          <span id="auth-header-label">Sign In</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Viewport -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+
+    <!-- ==================== VIEW 1: DISCOVER & REGIONAL MEETUPS ==================== -->
+    <section id="view-discover" class="space-y-8">
+
+      <!-- Flagship Featured Event Hero: Christmas to New Year Festive Edition -->
+      <div id="hero-featured-card" class="relative rounded-3xl overflow-hidden border border-amber-500/40 bg-gradient-to-br from-[#1d0b12] via-[#1a140d] to-zinc-950 shadow-2xl">
+        <div class="absolute inset-0 festive-glow pointer-events-none" style="background-image: radial-gradient(circle at 82% 18%, #e11d48 0%, transparent 45%), radial-gradient(circle at 18% 82%, #f59e0b 0%, transparent 45%), radial-gradient(circle at 50% 50%, #10b981 0%, transparent 55%);"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 sm:p-8 lg:p-10 items-center">
+          <!-- Left Event Info -->
+          <div class="lg:col-span-7 space-y-5">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-gradient-to-r from-rose-600 to-amber-500 text-white shadow-md shadow-rose-500/25">
+                <i class="fa-solid fa-champagne-glasses mr-1"></i> DEC 20, 2026 – JAN 1, 2027 • 13 DAYS OF NON-STOP FESTIVE VIBES
+              </span>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                <i class="fa-solid fa-gift mr-1"></i> Win Registration Fees Back!
+              </span>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/30">
+                Strictly 18+
+              </span>
+            </div>
+
+            <h2 class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+              GREATER REGIONS IN UGANDA — <span class="text-transparent bg-clip-text festive-gradient">CHRISTMAS TO NEW YEAR: WE ARE TO NYASH NYASH BABIES</span>
+            </h2>
+
+            <p class="text-zinc-200 text-sm sm:text-base leading-relaxed max-w-2xl">
+              From <strong class="text-amber-300">December 20th all the way through Christmas, Boxing Day &amp; New Year's Day (Jan 1, 2027)</strong>, we are celebrating the ultimate festive tour across Uganda!
+              <span class="text-rose-300 font-semibold">Nyash nyash babies, sugar mummies &amp; sugar daddies — come meet your dream partners!</span>
+              Register now for a chance to win back your registration fees!
+            </p>
+
+            <!-- Date, Time & Venue Pills -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              <div class="bg-black/50 border border-rose-500/20 rounded-2xl p-3 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center shrink-0">
+                  <i class="fa-regular fa-calendar-check text-lg"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] uppercase text-zinc-400 font-semibold">Festive Season Run</div>
+                  <div class="text-xs sm:text-sm font-bold text-white">Dec 20, 2026 – Jan 1, 2027</div>
+                </div>
+              </div>
+
+              <div class="bg-black/50 border border-amber-500/20 rounded-2xl p-3 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-location-dot text-lg"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] uppercase text-zinc-400 font-semibold">National Venues</div>
+                  <div class="text-xs sm:text-sm font-bold text-white">Kampala • Soroti • Mbarara • Gulu • Entebbe</div>
+                </div>
+              </div>
+
+              <div class="bg-black/50 border border-emerald-500/20 rounded-2xl p-3 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-phone-volume text-lg"></i>
+                </div>
+                <div>
+                  <div class="text-[11px] uppercase text-zinc-400 font-semibold">RSVP &amp; Fee Draw</div>
+                  <div class="text-xs sm:text-sm font-bold text-amber-400">0781584457 / 0703897897</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <button onclick="openEventDetail('flagship-greater-regions')" class="px-6 py-3.5 rounded-2xl gold-gradient text-black font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/25 hover:brightness-110 active:scale-[0.98] transition-all flex items-center gap-2">
+                <i class="fa-solid fa-ticket"></i> Get Festive &amp; Season Passes
+              </button>
+              <button onclick="navigateTo('cricket')" class="px-5 py-3.5 rounded-2xl bg-emerald-600/25 hover:bg-emerald-600/35 border border-emerald-500/40 text-emerald-300 font-bold text-sm flex items-center gap-2 transition-all">
+                <i class="fa-solid fa-baseball-bat-ball"></i> Lugogo Cricket Hub
+              </button>
+              <a href="https://wa.me/256781584457?text=Hello%20Greater%20Regions%20in%20Uganda!%20I%20want%20to%20register%20for%20Christmas%20to%20New%20Year%20(We%20Are%20To%20Nyash%20Nyash%20Babies)%20and%20enter%20the%20fee%20giveaway!" target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-2xl bg-zinc-900/90 hover:bg-zinc-800 border border-white/15 text-white font-bold text-sm flex items-center gap-2 transition-all">
+                <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i> WhatsApp RSVP
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Countdown & Tier Preview Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-zinc-950/85 border border-white/10 rounded-3xl p-5 sm:p-6 space-y-5 shadow-xl">
+              <div class="flex items-center justify-between border-b border-white/10 pb-3">
+                <span id="countdown-label" class="text-xs font-bold uppercase tracking-wider text-rose-400">
+                  <i class="fa-solid fa-sparkles mr-1.5"></i>Countdown to Christmas Kickoff (Dec 20)
+                </span>
+                <span class="text-[11px] font-semibold text-amber-300">13-Day Marathon</span>
+              </div>
+
+              <!-- Live Countdown Grid -->
+              <div id="countdown-grid" class="grid grid-cols-4 gap-2 text-center">
+                <div class="bg-zinc-900 border border-white/5 rounded-2xl py-3">
+                  <div id="cd-days" class="font-display text-2xl sm:text-3xl font-extrabold text-white">17</div>
+                  <div class="text-[10px] uppercase tracking-wider text-zinc-400 mt-0.5">Days</div>
+                </div>
+                <div class="bg-zinc-900 border border-white/5 rounded-2xl py-3">
+                  <div id="cd-hours" class="font-display text-2xl sm:text-3xl font-extrabold text-amber-400">07</div>
+                  <div class="text-[10px] uppercase tracking-wider text-zinc-400 mt-0.5">Hours</div>
+                </div>
+                <div class="bg-zinc-900 border border-white/5 rounded-2xl py-3">
+                  <div id="cd-mins" class="font-display text-2xl sm:text-3xl font-extrabold text-rose-400">32</div>
+                  <div class="text-[10px] uppercase tracking-wider text-zinc-400 mt-0.5">Mins</div>
+                </div>
+                <div class="bg-zinc-900 border border-white/5 rounded-2xl py-3">
+                  <div id="cd-secs" class="font-display text-2xl sm:text-3xl font-extrabold text-emerald-400">00</div>
+                  <div class="text-[10px] uppercase tracking-wider text-zinc-400 mt-0.5">Secs</div>
+                </div>
+              </div>
+
+              <!-- Quick Ticket Tier Summary -->
+              <div class="space-y-2">
+                <div class="text-xs font-semibold text-zinc-400 uppercase tracking-wider">Official Festive &amp; Crossover Passes</div>
+                <div class="grid grid-cols-2 gap-2 text-xs">
+                  <div class="flex justify-between items-center bg-zinc-900/90 px-3 py-2 rounded-xl border border-white/5">
+                    <span class="text-zinc-300">Single Entry</span>
+                    <span class="font-bold text-white">UGX 20K</span>
+                  </div>
+                  <div class="flex justify-between items-center bg-zinc-900/90 px-3 py-2 rounded-xl border border-white/5">
+                    <span class="text-amber-300">VIP Pass</span>
+                    <span class="font-bold text-amber-400">UGX 40K</span>
+                  </div>
+                  <div class="flex justify-between items-center bg-rose-950/60 px-3 py-2 rounded-xl border border-rose-500/40 col-span-2">
+                    <span class="text-rose-200 font-bold"><i class="fa-solid fa-crown text-amber-400 mr-1"></i>Festive Season All-Access (Dec 20–Jan 1)</span>
+                    <span class="font-extrabold text-amber-300">UGX 250K</span>
+                  </div>
+                  <div class="flex justify-between items-center bg-zinc-900/90 px-3 py-2 rounded-xl border border-white/5">
+                    <span class="text-zinc-300">Table of 4 / 6</span>
+                    <span class="font-bold text-white">300K / 500K</span>
+                  </div>
+                  <div class="flex justify-between items-center bg-zinc-900/90 px-3 py-2 rounded-xl border border-amber-500/30">
+                    <span class="text-amber-400 font-semibold">Platinum VVIP</span>
+                    <span class="font-bold text-amber-300">UGX 1M</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Promo Giveaway Callout Box -->
+              <div class="bg-gradient-to-r from-emerald-950/90 to-zinc-900 border border-emerald-500/30 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                <div class="text-xs">
+                  <div class="font-bold text-emerald-300">Registration Fee Giveaway Draw</div>
+                  <div class="text-zinc-300 mt-0.5">Call/MoMo: <span class="font-mono font-bold text-white">0781584457 / 0703897897</span></div>
+                </div>
+                <button onclick="copyPhoneNumbers()" class="px-3 py-2 rounded-xl bg-emerald-500 text-black font-bold text-xs shrink-0 hover:bg-emerald-400 transition-colors">
+                  <i class="fa-regular fa-copy mr-1"></i>Copy
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search, Festive Phase Tabs & Regional Filter Controls -->
+      <div class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div>
+            <h3 id="discover-section-title" class="font-display text-xl sm:text-2xl font-bold text-white">
+              Christmas to New Year Festive Schedule (Dec 20 – Jan 1)
+            </h3>
+            <p class="text-xs sm:text-sm text-zinc-400">Filter by Ugandan region or festive date phase across our 13-day celebration</p>
+          </div>
+
+          <!-- Search Input -->
+          <div class="relative w-full md:w-80">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-zinc-400 text-sm"></i>
+            <input id="event-search-input" type="text" oninput="renderEventsGrid()" placeholder="Search Nyash Nyash, Soroti, New Year..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-zinc-900 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-500 transition-colors" />
+          </div>
+        </div>
+
+        <!-- Festive Date / Phase Tabs -->
+        <div class="bg-zinc-900/70 p-2 rounded-2xl border border-white/10 flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-rose-400 px-2 shrink-0">
+            <i class="fa-solid fa-calendar-star mr-1"></i>Season Phase:
+          </span>
+          <button onclick="setPhaseFilter('All Season')" data-phase="All Season" class="phase-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-rose-600 text-white transition-all">
+            All Season (Dec 20 – Jan 1)
+          </button>
+          <button onclick="setPhaseFilter('Pre-Christmas')" data-phase="Pre-Christmas" class="phase-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-zinc-950 text-zinc-300 hover:text-white border border-white/5 transition-all">
+            Pre-Christmas (Dec 20)
+          </button>
+          <button onclick="setPhaseFilter('Christmas Eve & Day')" data-phase="Christmas Eve &amp; Day" class="phase-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-zinc-950 text-zinc-300 hover:text-white border border-white/5 transition-all">
+            Christmas Eve &amp; Day (Dec 24–25)
+          </button>
+          <button onclick="setPhaseFilter('Boxing Day')" data-phase="Boxing Day" class="phase-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-zinc-950 text-zinc-300 hover:text-white border border-white/5 transition-all">
+            Boxing Day (Dec 26)
+          </button>
+          <button onclick="setPhaseFilter('New Year Crossover')" data-phase="New Year Crossover" class="phase-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-zinc-950 text-zinc-300 hover:text-white border border-white/5 transition-all">
+            New Year Crossover (Dec 31 – Jan 1)
+          </button>
+        </div>
+
+        <!-- Regional Filter Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+          <button onclick="setRegionFilter('All')" data-region="All" class="region-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-amber-500 text-black transition-all">
+            All Regions
+          </button>
+          <button onclick="setRegionFilter('Central')" data-region="Central" class="region-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-zinc-900 text-zinc-300 border border-white/10 hover:border-amber-500/50 transition-all">
+            Central (Buganda)
+          </button>
+          <button onclick="setRegionFilter('Eastern')" data-region="Eastern" class="region-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-zinc-900 text-zinc-300 border border-white/10 hover:border-amber-500/50 transition-all">
+            Eastern (Teso / Busoga)
+          </button>
+          <button onclick="setRegionFilter('Western')" data-region="Western" class="region-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-zinc-900 text-zinc-300 border border-white/10 hover:border-amber-500/50 transition-all">
+            Western (Ankole / Tooro)
+          </button>
+          <button onclick="setRegionFilter('Northern')" data-region="Northern" class="region-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-zinc-900 text-zinc-300 border border-white/10 hover:border-amber-500/50 transition-all">
+            Northern (Acholi / Lango)
+          </button>
+        </div>
+      </div>
+
+      <!-- Events Discovery Grid -->
+      <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: EVENT DETAIL & CHECKOUT ==================== -->
+    <section id="view-event-detail" class="hidden space-y-6">
+      <button onclick="navigateTo('discover')" class="inline-flex items-center gap-2 text-sm font-semibold text-zinc-400 hover:text-amber-400 transition-colors">
+        <i class="fa-solid fa-arrow-left"></i> Back to All Events
+      </button>
+
+      <div id="event-detail-container" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Populated dynamically when an event is clicked -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: ORGANIZER CREATE EVENT PORTAL ==================== -->
+    <section id="view-create" class="hidden max-w-3xl mx-auto space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-white/10 space-y-6">
+        <div class="flex items-center justify-between border-b border-white/10 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Organizer Studio</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Publish a Regional Event</h2>
+            <p class="text-xs sm:text-sm text-zinc-400 mt-1">List your concert, comedy night, or regional meetup across Uganda with instant Mobile Money ticketing.</p>
+          </div>
+          <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl">
+            <i class="fa-solid fa-calendar-plus"></i>
+          </div>
+        </div>
+
+        <form id="create-event-form" onsubmit="handleCreateEvent(event)" class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Event Title *</label>
+              <input type="text" id="ce-title" required placeholder="e.g., Teso VIP Night & Social Gala" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Uganda Region *</label>
+              <select id="ce-region" required class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none">
+                <option value="Central">Central (Buganda / Kampala)</option>
+                <option value="Eastern">Eastern (Teso / Busoga / Soroti)</option>
+                <option value="Western">Western (Ankole / Tooro / Mbarara)</option>
+                <option value="Northern">Northern (Acholi / Lango / Gulu)</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Category *</label>
+              <select id="ce-category" required class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none">
+                <option value="Regional Meetup">Regional Meetup &amp; Social</option>
+                <option value="Comedy Night">Comedy Night</option>
+                <option value="Music & Festival">Music &amp; Festival</option>
+                <option value="VIP Gala">VIP Gala &amp; Nightlife</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Festive Season Phase *</label>
+              <select id="ce-phase" required class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none">
+                <option value="Pre-Christmas">Pre-Christmas (Dec 20 – Dec 23)</option>
+                <option value="Christmas Eve & Day">Christmas Eve &amp; Day (Dec 24 – Dec 25)</option>
+                <option value="Boxing Day">Boxing Day (Dec 26)</option>
+                <option value="New Year Crossover">New Year Crossover (Dec 31 – Jan 1)</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Event Date &amp; Time *</label>
+              <input type="text" id="ce-date" required placeholder="e.g., Thur, 31st Dec 2026 • 8:00 PM" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Venue &amp; City *</label>
+              <input type="text" id="ce-venue" required placeholder="e.g., Cloud 9 Arena Gardens, Soroti" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Organizer Name *</label>
+              <input type="text" id="ce-organizer" required placeholder="e.g., Greater Regions Management" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">RSVP / Registration Phone *</label>
+              <input type="text" id="ce-phone" value="0781584457 / 0703897897" required class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Event Description &amp; Highlights *</label>
+            <textarea id="ce-description" rows="3" required placeholder="Describe the lineup, social vibe, VIP perks, and giveaway details..." class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Custom Ticket Pricing -->
+          <div class="bg-zinc-900/70 p-4 rounded-2xl border border-white/5 space-y-3">
+            <div class="text-xs font-bold uppercase text-amber-400">Ticket Tier Pricing (UGX)</div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-[11px] text-zinc-400 mb-1">General Entry (UGX)</label>
+                <input type="number" id="ce-price-entry" value="20000" min="5000" step="1000" required class="w-full px-3 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-[11px] text-zinc-400 mb-1">VIP Pass (UGX)</label>
+                <input type="number" id="ce-price-vip" value="40000" min="10000" step="5000" required class="w-full px-3 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm text-white" />
+              </div>
+              <div class="col-span-2 sm:col-span-1">
+                <label class="block text-[11px] text-zinc-400 mb-1">VIP Table (UGX)</label>
+                <input type="number" id="ce-price-table" value="300000" min="50000" step="10000" required class="w-full px-3 py-2 rounded-xl bg-zinc-950 border border-white/10 text-sm text-white" />
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-2">
+            <button type="button" onclick="navigateTo('discover')" class="px-5 py-3 rounded-xl bg-zinc-800 text-zinc-300 font-semibold text-sm hover:bg-zinc-700">
+              Cancel
+            </button>
+            <button type="submit" id="ce-submit-btn" class="px-6 py-3 rounded-xl gold-gradient text-black font-extrabold text-sm shadow-lg shadow-amber-500/20 hover:brightness-110 transition-all">
+              <i class="fa-solid fa-rocket mr-1.5"></i> Publish Live Event
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: MY TICKETS & QR PASSES ==================== -->
+    <section id="view-tickets" class="hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">My Digital QR Tickets</h2>
+          <p class="text-xs sm:text-sm text-zinc-400">Present your scannable QR code at the venue gate for instant VIP/Entry check-in.</p>
+        </div>
+        <button onclick="navigateTo('discover')" class="px-4 py-2.5 rounded-xl bg-amber-500 text-black font-bold text-xs sm:text-sm self-start">
+          <i class="fa-solid fa-plus mr-1"></i> Book More Tickets
+        </button>
+      </div>
+
+      <div id="my-tickets-list" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Populated dynamically with QR codes -->
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: USER PROFILE & ACCOUNT ==================== -->
+    <section id="view-profile" class="hidden max-w-3xl mx-auto space-y-6">
+      <div class="glass-panel rounded-3xl p-6 sm:p-8 border border-white/10 space-y-6">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-white/10 pb-6">
+          <div class="flex items-center gap-4">
+            <div class="w-16 h-16 rounded-2xl gold-gradient flex items-center justify-center text-black font-black text-2xl shadow-lg">
+              <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <h2 id="profile-display-name" class="font-display text-xl sm:text-2xl font-bold text-white">Guest Explorer</h2>
+                <span id="profile-tier-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                  VIP Member
+                </span>
+              </div>
+              <p id="profile-email" class="text-xs sm:text-sm text-zinc-400 mt-0.5">Not signed in with email</p>
+              <p class="text-[11px] text-zinc-500 font-mono mt-1">Member ID: <span id="profile-uid">--</span></p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 w-full sm:w-auto">
+            <button id="profile-signin-btn" onclick="openAuthModal()" class="w-full sm:w-auto px-4 py-2.5 rounded-xl gold-gradient text-black font-bold text-xs sm:text-sm">
+              Sign In / Create Account
+            </button>
+            <button id="profile-signout-btn" onclick="handleSignOut()" class="hidden w-full sm:w-auto px-4 py-2.5 rounded-xl bg-rose-500/20 border border-rose-500/40 text-rose-300 font-bold text-xs sm:text-sm hover:bg-rose-500/30">
+              <i class="fa-solid fa-right-from-bracket mr-1"></i> Sign Out
+            </button>
+          </div>
+        </div>
+
+        <!-- Account Stats -->
+        <div class="grid grid-cols-3 gap-3 sm:gap-4 text-center">
+          <div class="bg-zinc-900/90 border border-white/5 rounded-2xl p-4">
+            <div id="stat-tickets-count" class="font-display text-2xl font-extrabold text-amber-400">0</div>
+            <div class="text-xs text-zinc-400 mt-1">Tickets Owned</div>
+          </div>
+          <div class="bg-zinc-900/90 border border-white/5 rounded-2xl p-4">
+            <div id="stat-events-count" class="font-display text-2xl font-extrabold text-emerald-400">0</div>
+            <div class="text-xs text-zinc-400 mt-1">Hosted Events</div>
+          </div>
+          <div class="bg-zinc-900/90 border border-white/5 rounded-2xl p-4">
+            <div class="font-display text-2xl font-extrabold text-rose-400">Active</div>
+            <div class="text-xs text-zinc-400 mt-1">Fee Draw Entry</div>
+          </div>
+        </div>
+
+        <!-- Official Registration Fee Giveaway Desk -->
+        <div class="bg-gradient-to-r from-amber-500/10 via-zinc-900 to-emerald-500/10 border border-amber-500/30 rounded-2xl p-5 space-y-3">
+          <div class="flex items-center gap-2 text-amber-400 font-bold text-sm">
+            <i class="fa-solid fa-award"></i> Official Registration &amp; Fee Giveaway Support Desk
+          </div>
+          <p class="text-xs text-zinc-300 leading-relaxed">
+            Every verified ticket holder and registered social meetup attendee is automatically entered into the Greater Regions in Uganda draw to win back 100% of their registration fees!
+          </p>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="tel:+256781584457" class="px-4 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-phone text-amber-400"></i> 0781 584 457
+            </a>
+            <a href="tel:+256703897897" class="px-4 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-phone text-emerald-400"></i> 0703 897 897
+            </a>
+            <button onclick="copyPhoneNumbers()" class="px-4 py-2 rounded-xl bg-amber-500 text-black text-xs font-bold">
+              Copy Numbers
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 6: LUGOGO CRICKET OVAL & VENUE HUB ==================== -->
+    <section id="view-cricket" class="hidden space-y-8">
+      <!-- Lugogo Cricket Oval Venue Banner -->
+      <div class="rounded-3xl overflow-hidden border border-emerald-500/40 bg-gradient-to-br from-emerald-950 via-zinc-950 to-zinc-900 p-6 sm:p-8 shadow-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider bg-emerald-500 text-black">
+                <i class="fa-solid fa-baseball-bat-ball mr-1"></i> Lugogo Cricket Oval • Kampala
+              </span>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">
+                Est. 1957 • Capacity ~5,000
+              </span>
+            </div>
+
+            <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+              Lugogo Cricket Oval <span class="text-emerald-400">Cricket &amp; Venue Hub</span>
+            </h2>
+            <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+              Historic home of Ugandan cricket and major complex gatherings in Lugogo, Kampala. Track live ball-by-ball scores, inspect upcoming fixtures, and reserve turf or practice nets in UGX.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+              <div class="bg-black/50 border border-white/10 rounded-2xl p-3">
+                <div class="text-[10px] uppercase text-zinc-400 font-bold">Location</div>
+                <div class="text-xs font-bold text-white mt-0.5">Lugogo, Kampala</div>
+              </div>
+              <div class="bg-black/50 border border-white/10 rounded-2xl p-3">
+                <div class="text-[10px] uppercase text-zinc-400 font-bold">GPS Coordinates</div>
+                <div class="text-xs font-mono font-bold text-emerald-300 mt-0.5">0.3259° N, 32.6041° E</div>
+              </div>
+              <div class="bg-black/50 border border-white/10 rounded-2xl p-3">
+                <div class="text-[10px] uppercase text-zinc-400 font-bold">Established</div>
+                <div class="text-xs font-bold text-amber-300 mt-0.5">1957</div>
+              </div>
+              <div class="bg-black/50 border border-white/10 rounded-2xl p-3">
+                <div class="text-[10px] uppercase text-zinc-400 font-bold">Cricket Capacity</div>
+                <div class="text-xs font-bold text-white mt-0.5">~5,000 Spectators</div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button onclick="copyLugogoCoords()" class="px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-white/15 text-xs font-bold text-white flex items-center gap-2">
+                <i class="fa-regular fa-copy text-emerald-400"></i> Copy Coordinates
+              </button>
+              <a href="https://www.google.com/maps/search/?api=1&query=0.3259,32.6041" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black text-xs font-extrabold flex items-center gap-2">
+                <i class="fa-solid fa-location-arrow"></i> Open in Google Maps
+              </a>
+            </div>
+          </div>
+
+          <!-- Live Ball-by-Ball Scorer Panel -->
+          <div class="lg:col-span-5 bg-zinc-950/90 border border-emerald-500/30 rounded-3xl p-5 sm:p-6 space-y-4 shadow-xl">
+            <div class="flex items-center justify-between border-b border-white/10 pb-3">
+              <div>
+                <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">Live Ball-by-Ball Scorer</span>
+                <h3 id="cricket-live-match-title" class="font-display text-base font-bold text-white mt-0.5">Uganda Cranes vs Kenya XI</h3>
+              </div>
+              <button onclick="switchCricketInnings()" class="px-2.5 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-[11px] font-bold text-amber-300 border border-white/10">
+                Switch Inn
+              </button>
+            </div>
+
+            <div class="flex items-baseline justify-between bg-zinc-900/90 p-4 rounded-2xl border border-white/5">
+              <div>
+                <div id="cricket-batting-team" class="text-xs font-semibold text-zinc-400">1st Innings • Uganda Cranes</div>
+                <div id="cricket-score-display" class="font-display text-3xl sm:text-4xl font-black text-white mt-1">164/4</div>
+              </div>
+              <div class="text-right">
+                <div class="text-[11px] text-zinc-400">Overs</div>
+                <div id="cricket-overs-display" class="font-mono text-xl font-extrabold text-emerald-400">18.2 / 20</div>
+              </div>
+            </div>
+
+            <!-- Recent Balls Strip -->
+            <div class="space-y-1.5">
+              <div class="text-[11px] uppercase tracking-wider text-zinc-400 font-bold">Recent Deliveries</div>
+              <div id="cricket-recent-balls" class="flex items-center gap-2 flex-wrap min-h-[32px]"></div>
+            </div>
+
+            <!-- Scoring Buttons -->
+            <div class="grid grid-cols-4 gap-2 pt-1">
+              <button onclick="recordCricketBall(0)" class="py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-extrabold text-white">0</button>
+              <button onclick="recordCricketBall(1)" class="py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-extrabold text-white">+1</button>
+              <button onclick="recordCricketBall(2)" class="py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-xs font-extrabold text-white">+2</button>
+              <button onclick="recordCricketBall(4)" class="py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-xs font-extrabold text-white">4</button>
+              <button onclick="recordCricketBall(6)" class="py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-xs font-extrabold text-black">6</button>
+              <button onclick="recordCricketBall('WD')" class="py-2.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-xs font-bold text-amber-300">WD</button>
+              <button onclick="recordCricketBall('W')" class="col-span-2 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-xs font-extrabold text-white">WICKET (W)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fixtures & Ground Booking Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Upcoming & Scheduled Matches + Add Fixture -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="glass-panel rounded-3xl p-6 border border-white/10 space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Fixtures &amp; Results</span>
+                <h3 class="font-display text-xl font-bold text-white">Lugogo Cricket Oval Match Schedule</h3>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                Turf &amp; Nets Ready
+              </span>
+            </div>
+
+            <div id="cricket-matches-list" class="space-y-3">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Add New Cricket Fixture Form -->
+          <div class="glass-panel rounded-3xl p-6 border border-white/10 space-y-4">
+            <h4 class="font-display text-lg font-bold text-white flex items-center gap-2">
+              <i class="fa-solid fa-calendar-plus text-emerald-400"></i> Add Lugogo Match Fixture
+            </h4>
+            <form id="cricket-match-form" onsubmit="handleAddCricketMatch(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input type="text" id="cm-teamA" required placeholder="Team A (e.g., Uganda Cranes)" class="px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-emerald-500 focus:outline-none" />
+              <input type="text" id="cm-teamB" required placeholder="Team B (e.g., Namibia Eagles)" class="px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-emerald-500 focus:outline-none" />
+              <input type="text" id="cm-date" required placeholder="Date & Time (e.g., Dec 12, 2026 • 1:30 PM)" class="px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-emerald-500 focus:outline-none" />
+              <select id="cm-format" class="px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-emerald-500 focus:outline-none">
+                <option value="T20 (20 Overs)">T20 (20 Overs)</option>
+                <option value="ODI (50 Overs)">ODI (50 Overs)</option>
+                <option value="Regional Cup">Regional Cup</option>
+              </select>
+              <button type="submit" class="sm:col-span-2 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-sm transition-all">
+                <i class="fa-solid fa-plus mr-1.5"></i> Add Match to Lugogo Schedule
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: UGX Ground & Net Booking -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="glass-panel rounded-3xl p-6 border border-amber-500/30 space-y-4">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Ground &amp; Net Reservation</span>
+              <h3 class="font-display text-xl font-bold text-white">Book Lugogo Oval / Nets (UGX)</h3>
+              <p class="text-xs text-zinc-400 mt-0.5">Reserve turf pitch slots, practice nets, or pavilion space with conflict checks.</p>
+            </div>
+
+            <form id="cricket-booking-form" onsubmit="handleCricketBooking(event)" class="space-y-3.5">
+              <div>
+                <label class="block text-xs font-semibold text-zinc-400 mb-1">Club / Team / Organizer *</label>
+                <input type="text" id="cb-org" required placeholder="e.g., Kampala Cricket Club" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-semibold text-zinc-400 mb-1">Facility *</label>
+                  <select id="cb-facility" onchange="updateCricketBookingRate()" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none">
+                    <option value="Main Turf Pitch" data-rate="1500000">Main Turf Pitch (UGX 1.5M)</option>
+                    <option value="Practice Nets (4 Lanes)" data-rate="250000">Practice Nets (UGX 250K)</option>
+                    <option value="Pavilion & Complex Event" data-rate="3500000">Pavilion &amp; Event (UGX 3.5M)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-zinc-400 mb-1">Date *</label>
+                  <input type="date" id="cb-date" required class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-zinc-400 mb-1">Session Slot *</label>
+                <select id="cb-slot" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none">
+                  <option value="Morning (08:00 - 12:30)">Morning (08:00 - 12:30)</option>
+                  <option value="Afternoon (13:30 - 18:00)">Afternoon (13:30 - 18:00)</option>
+                  <option value="Full Day (08:00 - 18:00)">Full Day (08:00 - 18:00)</option>
+                </select>
+              </div>
+
+              <div class="bg-zinc-900/90 p-3.5 rounded-2xl border border-white/10 flex items-center justify-between">
+                <span class="text-xs text-zinc-400 font-semibold">Estimated Fee</span>
+                <span id="cb-cost-preview" class="font-display text-lg font-extrabold text-amber-400">UGX 1,500,000</span>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-2xl gold-gradient text-black font-extrabold text-sm shadow-lg shadow-amber-500/20 hover:brightness-110 transition-all">
+                <i class="fa-solid fa-check-circle mr-1.5"></i> Confirm Lugogo Booking
+              </button>
+            </form>
+
+            <!-- Confirmed Lugogo Bookings -->
+            <div class="pt-3 border-t border-white/10 space-y-2.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-zinc-400">Confirmed Lugogo Bookings</div>
+              <div id="cricket-bookings-list" class="space-y-2">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MODAL: MOBILE MONEY & CARD CHECKOUT ==================== -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-zinc-950 border border-white/15 rounded-3xl max-w-lg w-full p-6 sm:p-7 space-y-5 shadow-2xl my-auto">
+      <div class="flex items-center justify-between border-b border-white/10 pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Instant Digital Pass</span>
+          <h3 class="font-display text-xl font-bold text-white">Complete Ticket Checkout</h3>
+        </div>
+        <button onclick="closeCheckoutModal()" class="w-9 h-9 rounded-full bg-zinc-900 text-zinc-400 hover:text-white flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Order Summary -->
+      <div id="checkout-summary" class="bg-zinc-900/90 rounded-2xl p-4 border border-white/5 space-y-2 text-xs">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Attendee Details -->
+      <div class="space-y-3">
+        <div>
+          <label class="block text-xs font-semibold text-zinc-400 mb-1">Full Name (Printed on QR Ticket) *</label>
+          <input type="text" id="chk-name" placeholder="e.g., Nakato Grace / Okello Brian" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-zinc-400 mb-1">Select Payment Method *</label>
+          <div class="grid grid-cols-3 gap-2">
+            <button type="button" onclick="selectPaymentMethod('MTN MoMo')" data-pay="MTN MoMo" class="pay-method-btn py-2.5 px-2 rounded-xl border border-amber-400 bg-amber-400/15 text-amber-300 font-bold text-xs flex flex-col items-center gap-1">
+              <span class="w-3 h-3 rounded-full bg-yellow-400 inline-block"></span>
+              MTN MoMo
+            </button>
+            <button type="button" onclick="selectPaymentMethod('Airtel Money')" data-pay="Airtel Money" class="pay-method-btn py-2.5 px-2 rounded-xl border border-white/10 bg-zinc-900 text-zinc-300 font-bold text-xs flex flex-col items-center gap-1">
+              <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
+              Airtel Money
+            </button>
+            <button type="button" onclick="selectPaymentMethod('Visa / Card')" data-pay="Visa / Card" class="pay-method-btn py-2.5 px-2 rounded-xl border border-white/10 bg-zinc-900 text-zinc-300 font-bold text-xs flex flex-col items-center gap-1">
+              <i class="fa-regular fa-credit-card text-emerald-400"></i>
+              Card / Bank
+            </button>
+          </div>
+        </div>
+
+        <div id="momo-phone-group">
+          <label class="block text-xs font-semibold text-zinc-400 mb-1">Mobile Money Number (Uganda) *</label>
+          <input type="tel" id="chk-phone" placeholder="e.g., 0781584457 or 0703897897" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+          <p class="text-[11px] text-zinc-400 mt-1">
+            <i class="fa-solid fa-shield-halved text-emerald-400 mr-1"></i> Automatic entry into the <span class="text-amber-300 font-semibold">Registration Fee Giveaway Draw</span>!
+          </p>
+        </div>
+      </div>
+
+      <button id="confirm-pay-btn" onclick="processTicketPayment()" class="w-full py-3.5 rounded-2xl gold-gradient text-black font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/20 hover:brightness-110 transition-all flex items-center justify-center gap-2">
+        <i class="fa-solid fa-lock"></i> Pay &amp; Generate QR Ticket
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: AUTHENTICATION (SIGN IN / SIGN UP) ==================== -->
+  <div id="auth-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-zinc-950 border border-white/15 rounded-3xl max-w-md w-full p-6 sm:p-7 space-y-5 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Greater Regions Account</span>
+          <h3 id="auth-modal-title" class="font-display text-xl font-bold text-white">Welcome Back</h3>
+        </div>
+        <button onclick="closeAuthModal()" class="w-9 h-9 rounded-full bg-zinc-900 text-zinc-400 hover:text-white flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Auth Mode Tabs -->
+      <div class="grid grid-cols-2 gap-2 bg-zinc-900 p-1 rounded-xl">
+        <button type="button" id="tab-signin" onclick="switchAuthTab('signin')" class="py-2 rounded-lg text-xs font-bold bg-amber-500 text-black transition-all">
+          Sign In
+        </button>
+        <button type="button" id="tab-signup" onclick="switchAuthTab('signup')" class="py-2 rounded-lg text-xs font-bold text-zinc-400 hover:text-white transition-all">
+          Create Account
+        </button>
+      </div>
+
+      <form id="auth-form" onsubmit="handleEmailAuth(event)" class="space-y-3.5">
+        <div id="auth-name-field" class="hidden">
+          <label class="block text-xs font-semibold text-zinc-400 mb-1">Full Name / Stage Name</label>
+          <input type="text" id="auth-name" placeholder="e.g., King From The East" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-400 mb-1">Email Address</label>
+          <input type="email" id="auth-email" required placeholder="you@example.com" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-zinc-400 mb-1">Password</label>
+          <input type="password" id="auth-password" required minlength="6" placeholder="••••••••" class="w-full px-4 py-2.5 rounded-xl bg-zinc-900 border border-white/10 text-sm text-white focus:border-amber-500 focus:outline-none" />
+        </div>
+        <button type="submit" id="auth-submit-btn" class="w-full py-3 rounded-xl gold-gradient text-black font-extrabold text-sm hover:brightness-110 transition-all">
+          Sign In to Account
+        </button>
+      </form>
+
+      <div class="relative flex py-1 items-center">
+        <div class="flex-grow border-t border-white/10"></div>
+        <span class="flex-shrink mx-3 text-[11px] uppercase text-zinc-500">or continue with</span>
+        <div class="flex-grow border-t border-white/10"></div>
+      </div>
+
+      <button type="button" onclick="handleGoogleSignIn()" class="w-full py-3 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-white/10 text-white font-semibold text-sm flex items-center justify-center gap-2.5 transition-all">
+        <i class="fa-brands fa-google text-amber-400"></i> Continue with Google
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== MOBILE BOTTOM NAVIGATION BAR ==================== -->
+  <nav class="lg:hidden fixed bottom-0 inset-x-0 z-40 glass-panel border-t border-white/10 px-2 py-2">
+    <div class="grid grid-cols-5 gap-1 text-center">
+      <button onclick="navigateTo('discover')" data-mob-nav="discover" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-amber-400">
+        <i class="fa-solid fa-house text-base"></i>
+        <span class="text-[10px] font-bold mt-1">Home</span>
+      </button>
+      <button onclick="navigateTo('meetups')" data-mob-nav="meetups" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-zinc-400">
+        <i class="fa-solid fa-heart text-base"></i>
+        <span class="text-[10px] font-medium mt-1">Meetups</span>
+      </button>
+      <button onclick="navigateTo('cricket')" data-mob-nav="cricket" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-zinc-400">
+        <i class="fa-solid fa-baseball-bat-ball text-base text-emerald-400"></i>
+        <span class="text-[10px] font-medium mt-1">Cricket</span>
+      </button>
+      <button onclick="navigateTo('tickets')" data-mob-nav="tickets" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-zinc-400 relative">
+        <i class="fa-solid fa-ticket text-base"></i>
+        <span id="mob-ticket-badge" class="hidden absolute top-1 right-3 w-4 h-4 rounded-full bg-emerald-500 text-black text-[9px] font-black flex items-center justify-center">0</span>
+        <span class="text-[10px] font-medium mt-1">Tickets</span>
+      </button>
+      <button onclick="navigateTo('profile')" data-mob-nav="profile" class="mob-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-zinc-400">
+        <i class="fa-solid fa-user text-base"></i>
+        <span class="text-[10px] font-medium mt-1">Account</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== 1. FIREBASE-SAFE & LOCALSTORAGE PERSISTENCE ENGINE ==================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import {
+      getAuth,
+      signInAnonymously,
+      signInWithCustomToken,
+      onAuthStateChanged,
+      createUserWithEmailAndPassword,
+      signInWithEmailAndPassword,
+      signInWithPopup,
+      GoogleAuthProvider,
+      signOut,
+      updateProfile
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      onSnapshot
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const LOCAL_STORAGE_KEY = 'greater_regions_uganda_state_v1';
+
+    // Initialize Firebase safely only when runtime config is injected
+    let auth = null;
+    let db = null;
+    let appId = 'greater-regions-uganda';
+    let firebaseReady = false;
+
+    try {
+      if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+        const parsedConfig = JSON.parse(__firebase_config);
+        if (parsedConfig && parsedConfig.apiKey) {
+          const fbApp = initializeApp(parsedConfig);
+          auth = getAuth(fbApp);
+          db = getFirestore(fbApp);
+          if (typeof __app_id !== 'undefined' && __app_id) {
+            appId = __app_id;
+          }
+          firebaseReady = true;
+        }
+      }
+    } catch (e) {
+      console.warn('Firebase runtime config not active; using localStorage persistence.', e);
+      firebaseReady = false;
+    }
+
+    // ==================== 2. CURATED DEFAULT UGANDAN EVENTS ====================
+    const STANDARD_FESTIVE_TIERS = [
+      { id: 'entry', name: 'General Entry', price: 20000, desc: 'Standard event access + Registration Fee Giveaway entry' },
+      { id: 'vip', name: 'VIP Pass', price: 40000, desc: 'Fast-track VIP lane, stage view & VIP social lounge' },
+      { id: 'season_pass', name: 'Season Pass (All Christmas to New Year Events)', price: 250000, desc: 'VIP All-Access to EVERY event from Dec 20, 2026 to Jan 1, 2027!' },
+      { id: 'table4', name: 'Table of 4', price: 300000, desc: 'Reserved VIP table for 4 + complimentary drinks' },
+      { id: 'table6', name: 'Table of 6', price: 500000, desc: 'Premium group table for 6 + bottle service' },
+      { id: 'platinum', name: 'Platinum VVIP', price: 1000000, desc: 'Front-row VVIP sofa, premium spirits & artist meet' }
+    ];
+
+    const DEFAULT_EVENTS = [
+      {
+        id: 'flagship-greater-regions',
+        title: 'CHRISTMAS EVE EXTRAVAGANZA: 2 KINGS, ONE MIC & NYASH NYASH BABIES NIGHT',
+        subtitle: 'GREATER REGIONS IN UGANDA — CHRISTMAS TO NEW YEAR FLAGSHIP SHOW',
+        region: 'Eastern',
+        phase: 'Christmas Eve & Day',
+        category: 'Comedy Night',
+        date: 'Thur, 24th Dec 2026 • Gates Open 12:00 PM',
+        venue: 'Cloud 9 Arena Gardens - Soroti City',
+        organizer: 'GREATER REGIONS IN UGANDA & KIKI MANAGEMENT',
+        host: 'THE KING FROM THE EAST',
+        starring: 'Napoleon • Dr. Hilary Okello • Patrick Salvado',
+        phone: '0781584457 / 0703897897',
+        ageRestriction: 'Strictly 18+ | Drink Responsibly',
+        accentGradient: 'from-rose-700 via-amber-600 to-zinc-950',
+        badge: 'DEC 24 • CHRISTMAS EVE',
+        description: `The biggest Christmas Eve comedy, nightlife & social connection extravaganza in Teso and across Uganda!
+
+Part of our 13-day "CHRISTMAS TO NEW YEAR: WE ARE TO NYASH NYASH BABIES" tour (Dec 20, 2026 – Jan 1, 2027). Nyash nyash babies, sugar mummies & sugar daddies — come meet your dream partners! Register now on 0781584457 / 0703897897 for a chance to win back your registration fees!`,
+        tiers: [...STANDARD_FESTIVE_TIERS]
+      },
+      {
+        id: 'dec20-kampala-kickoff',
+        title: 'FESTIVE SEASON KICKOFF: WE ARE TO NYASH NYASH BABIES PRE-CHRISTMAS BASH',
+        subtitle: 'OPENING NIGHT OF THE 13-DAY CHRISTMAS TO NEW YEAR TOUR',
+        region: 'Central',
+        phase: 'Pre-Christmas',
+        category: 'Regional Meetup',
+        date: 'Sun, 20th Dec 2026 • Gates 4:00 PM',
+        venue: 'Lugogo Cricket Oval VIP Lounge, Kampala',
+        organizer: 'GREATER REGIONS IN UGANDA',
+        host: 'MC Kats & Sheila Gashumba',
+        starring: 'Top Kampala DJs • Surprise Afro-Beat Stars • VIP Matchmakers',
+        phone: '0781584457 / 0703897897',
+        ageRestriction: 'Strictly 18+ | Drink Responsibly',
+        accentGradient: 'from-amber-600 via-rose-700 to-zinc-950',
+        badge: 'DEC 20 • SEASON KICKOFF',
+        description: `The official opening bash of "CHRISTMAS TO NEW YEAR: WE ARE TO NYASH NYASH BABIES"! Kick off your festive holidays in Kampala with high-energy DJ sets, luxury VIP booths, and social connections for nyash nyash babies, sugar mummies, and sugar daddies. Register via 0781584457 / 0703897897 to enter the registration fee refund draw!`,
+        tiers: [...STANDARD_FESTIVE_TIERS]
+      },
+      {
+        id: 'dec25-mbarara-christmas-day',
+        title: 'CHRISTMAS DAY MEGA CELEBRATION: NYASH NYASH BABIES CHRISTMAS SPECIAL',
+        subtitle: 'WESTERN FESTIVE DAY-TO-NIGHT GALA',
+        region: 'Western',
+        phase: 'Christmas Eve & Day',
+        category: 'VIP Gala',
+        date: 'Fri, 25th Dec 2026 • Gates 2:00 PM',
+        venue: 'Agip Motel Gardens, Mbarara City',
+        organizer: 'GREATER REGIONS IN UGANDA',
+        host: 'Dr. Hilary Okello',
+        starring: 'Ray G • Napoleone • Western Region All-Stars',
+        phone: '0781584457 / 0703897897',
+        ageRestriction: 'Strictly 18+ | Drink Responsibly',
+        accentGradient: 'from-emerald-700 via-rose-800 to-zinc-950',
+        badge: 'DEC 25 • CHRISTMAS DAY',
+        description: `Celebrate Christmas Day in grand Western Uganda style! Mbarara, Fort Portal, and Kabale unite for non-stop music, comedy, and VIP social connections. Come meet your dream partners and register on 0781584457 / 0703897897 for a chance to win back your registration fees!`,
+        tiers: [...STANDARD_FESTIVE_TIERS]
+      },
+      {
+        id: 'dec26-gulu-boxing-day',
+        title: 'BOXING DAY VIP POOL & NIGHT PARTY: NORTHERN FESTIVE TAKEOVER',
+        subtitle: 'ACHOLI & LANGO SUNSET POOL SPLASH & ALL-NIGHT AFTERPARTY',
+        region: 'Northern',
+        phase: 'Boxing Day',
+        category: 'Music & Festival',
+        date: 'Sat, 26th Dec 2026 • Gates 1:00 PM',
+        venue: 'Boma Hotel Poolside & Kaunda Grounds, Gulu City',
+        organizer: 'GREATER REGIONS IN UGANDA',
+        host: 'The King From The East',
+        starring: 'Bosmic Otim • Eddy Kenzo • Northern Sound Systems',
+        phone: '0781584457 / 0703897897',
+        ageRestriction: 'Strictly 18+ | Drink Responsibly',
+        accentGradient: 'from-purple-700 via-amber-700 to-zinc-950',
+        badge: 'DEC 26 • BOXING DAY',
+        description: `Unwrap your Boxing Day gifts poolside in Gulu! Afternoon pool vibes transition into an electrifying Northern Uganda night rave. Nyash nyash babies, sugar mummies & sugar daddies — register on 0781584457 / 0703897897 to win registration fees!`,
+        tiers: [...STANDARD_FESTIVE_TIERS]
+      },
+      {
+        id: 'dec31-nye-crossover-gala',
+        title: "NEW YEAR'S EVE CROSSOVER GALA: NYASH NYASH BABIES COUNTDOWN TO 2027",
+        subtitle: 'LIVE KAMPALA & SOROTI FIREWORKS SIMULCAST & VVIP GALA',
+        region: 'Eastern',
+        phase: 'New Year Crossover',
+        category: 'VIP Gala',
+        date: 'Thur, 31st Dec 2026 • 6:00 PM Till Dawn',
+        venue: 'Cloud 9 Arena Soroti & Serena Gardens Kampala (Live Simulcast)',
+        organizer: 'GREATER REGIONS IN UGANDA',
+        host: 'The King From The East & Patrick Salvado',
+        starring: 'All-Star Ugandan Headliners • Midnight Fireworks Spectacular',
+        phone: '0781584457 / 0703897897',
+        ageRestriction: 'Strictly 18+ | Drink Responsibly',
+        accentGradient: 'from-amber-500 via-rose-600 to-purple-950',
+        badge: 'DEC 31 • NYE COUNTDOWN TO 2027',
+        description: `Cross over into 2027 in luxury! Massive midnight fireworks, champagne toasts, live simulcast between Soroti and Kampala, and the grandest New Year's Eve social gathering in Uganda. Register via 0781584457 / 0703897897 to win back your registration fees!`,
+        tiers: [...STANDARD_FESTIVE_TIERS]
+      },
+      {
+        id: 'jan1-entebbe-beach-finale',
+        title: "NEW YEAR'S DAY HANGOVER & AFTERPARTY FINALE: NYASH NYASH BABIES BEACH FEST",
+        subtitle: 'LAKE VICTORIA SUNSET COOL-DOWN & GRAND FEE GIVEAWAY DRAW',
+        region: 'Central',
+        phase: 'New Year Crossover',
+        category: 'Regional Meetup',
+        date: 'Fri, 1st Jan 2027 • 12:00 PM Till Late',
+        venue: 'Spinnaker / Aero Beach Shores, Entebbe',
+        organizer: 'GREATER REGIONS IN UGANDA',
+        host: 'Greater Regions All-Star Hosts',
+        starring: 'Live Beach Bands • Lakeside DJs • Grand Fee Refund Raffle Draw',
+        phone: '0781584457 / 0703897897',
+        ageRestriction: 'Strictly 18+ | Drink Responsibly',
+        accentGradient: 'from-cyan-600 via-emerald-700 to-zinc-950',
+        badge: 'JAN 1, 2027 • GRAND FINALE',
+        description: `Welcome January 1st, 2027 on the white sands of Entebbe! The grand finale of our Christmas-to-New-Year tour featuring lakeside cocktails, Nyash Nyash Babies beach games, dream partner networking, and the live Grand Registration Fee Giveaway Draw for all numbers registered on 0781584457 / 0703897897!`,
+        tiers: [...STANDARD_FESTIVE_TIERS]
+      }
+    ];
+
+    const DEFAULT_CRICKET_MATCHES = [
+      {
+        id: 'LGO-M1',
+        teamA: 'Uganda Cricket Cranes',
+        teamB: 'Kenya Simbas',
+        date: 'Dec 06, 2026 • 1:30 PM EAT',
+        format: 'T20 (20 Overs)',
+        status: 'LIVE',
+        innings: 1,
+        runsA: 164,
+        wicketsA: 4,
+        ballsA: 110,
+        runsB: 0,
+        wicketsB: 0,
+        ballsB: 0,
+        recentBalls: ['1', '4', '0', '6', '2', '1']
+      },
+      {
+        id: 'LGO-M2',
+        teamA: 'Aziz Damani CC',
+        teamB: 'Kutchi Tigers CC',
+        date: 'Dec 12, 2026 • 10:00 AM EAT',
+        format: 'ODI (50 Overs)',
+        status: 'UPCOMING',
+        innings: 1,
+        runsA: 0,
+        wicketsA: 0,
+        ballsA: 0,
+        runsB: 0,
+        wicketsB: 0,
+        ballsB: 0,
+        recentBalls: []
+      }
+    ];
+
+    const DEFAULT_CRICKET_BOOKINGS = [
+      {
+        id: 'LGO-BK-101',
+        org: 'Uganda Cricket Association Camp',
+        facility: 'Main Turf Pitch',
+        date: '2026-12-06',
+        slot: 'Morning (08:00 - 12:30)',
+        cost: 1500000
+      }
+    ];
+
+    // ==================== 3. APPLICATION STATE & LOCALSTORAGE SYNC ====================
+    const state = {
+      currentUser: null,
+      currentView: 'discover',
+      regionFilter: 'All',
+      phaseFilter: 'All Season',
+      onlyMeetups: false,
+      events: [...DEFAULT_EVENTS],
+      selectedEvent: null,
+      ticketQuantities: {},
+      selectedPaymentMethod: 'MTN MoMo',
+      userTickets: [],
+      authMode: 'signin',
+      cricketMatches: [...DEFAULT_CRICKET_MATCHES],
+      activeCricketMatchId: 'LGO-M1',
+      cricketBookings: [...DEFAULT_CRICKET_BOOKINGS]
+    };
+
+    function persistLocalState() {
+      try {
+        const customEvents = state.events.filter(ev => !DEFAULT_EVENTS.some(d => d.id === ev.id));
+        const payload = {
+          customEvents,
+          userTickets: state.userTickets,
+          cricketMatches: state.cricketMatches,
+          activeCricketMatchId: state.activeCricketMatchId,
+          cricketBookings: state.cricketBookings
+        };
+        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(payload));
+      } catch (err) {
+        console.warn('Could not write to localStorage:', err);
+      }
+    }
+
+    function hydrateLocalState() {
+      try {
+        const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed.customEvents)) {
+          state.events = [...DEFAULT_EVENTS, ...parsed.customEvents];
+        }
+        if (Array.isArray(parsed.userTickets)) {
+          state.userTickets = parsed.userTickets;
+        }
+        if (Array.isArray(parsed.cricketMatches) && parsed.cricketMatches.length > 0) {
+          state.cricketMatches = parsed.cricketMatches;
+        }
+        if (parsed.activeCricketMatchId) {
+          state.activeCricketMatchId = parsed.activeCricketMatchId;
+        }
+        if (Array.isArray(parsed.cricketBookings)) {
+          state.cricketBookings = parsed.cricketBookings;
+        }
+      } catch (err) {
+        console.warn('Could not hydrate from localStorage:', err);
+      }
+    }
+
+    // ==================== 4. AUTHENTICATION & FIRESTORE SYNC ====================
+    async function initAuthAndData() {
+      hydrateLocalState();
+      updateTicketBadges();
+      renderEventsGrid();
+      renderMyTickets();
+      renderCricketHub();
+
+      if (!firebaseReady) {
+        return;
+      }
+
+      try {
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+      } catch (err) {
+        console.warn('Initial auth check:', err.message);
+      }
+
+      onAuthStateChanged(auth, (user) => {
+        state.currentUser = user;
+        updateAuthUI();
+        if (user) {
+          subscribeToPublicEvents();
+          subscribeToUserTickets(user.uid);
+        }
+      });
+    }
+
+    function subscribeToPublicEvents() {
+      if (!firebaseReady || !state.currentUser) return;
+      const eventsCol = collection(db, 'artifacts', appId, 'public', 'data', 'events');
+      onSnapshot(eventsCol, (snapshot) => {
+        const customEvents = [];
+        snapshot.forEach((docSnap) => {
+          customEvents.push({ id: docSnap.id, ...docSnap.data() });
+        });
+        state.events = [...DEFAULT_EVENTS, ...customEvents];
+        persistLocalState();
+        renderEventsGrid();
+        updateProfileStats();
+      }, (error) => {
+        console.warn('Events listener error:', error);
+      });
+    }
+
+    function subscribeToUserTickets(uid) {
+      if (!firebaseReady || !uid) return;
+      const ticketsCol = collection(db, 'artifacts', appId, 'users', uid, 'tickets');
+      onSnapshot(ticketsCol, (snapshot) => {
+        const tickets = [];
+        snapshot.forEach((docSnap) => {
+          tickets.push({ id: docSnap.id, ...docSnap.data() });
+        });
+        tickets.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+        if (tickets.length > 0 || state.userTickets.length === 0) {
+          state.userTickets = tickets.length > 0 ? tickets : state.userTickets;
+        }
+        persistLocalState();
+        updateTicketBadges();
+        renderMyTickets();
+        updateProfileStats();
+      }, (error) => {
+        console.warn('Tickets listener error:', error);
+      });
+    }
+
+    function updateAuthUI() {
+      const user = state.currentUser;
+      const headerLabel = document.getElementById('auth-header-label');
+      const profileName = document.getElementById('profile-display-name');
+      const profileEmail = document.getElementById('profile-email');
+      const profileUid = document.getElementById('profile-uid');
+      const signInBtn = document.getElementById('profile-signin-btn');
+      const signOutBtn = document.getElementById('profile-signout-btn');
+
+      if (user && !user.isAnonymous) {
+        const name = user.displayName || user.email?.split('@')[0] || 'VIP Member';
+        headerLabel.textContent = name;
+        profileName.textContent = name;
+        profileEmail.textContent = user.email || 'Verified Member';
+        profileUid.textContent = user.uid;
+        signInBtn.classList.add('hidden');
+        signOutBtn.classList.remove('hidden');
+      } else {
+        headerLabel.textContent = 'Sign In';
+        profileName.textContent = 'Guest Explorer';
+        profileEmail.textContent = 'Saved locally & ready to sync';
+        profileUid.textContent = user ? user.uid : 'LOCAL-GUEST';
+        signInBtn.classList.remove('hidden');
+        signOutBtn.classList.add('hidden');
+      }
+    }
+
+    function updateTicketBadges() {
+      const count = state.userTickets.length;
+      const navBadge = document.getElementById('nav-ticket-badge');
+      const mobBadge = document.getElementById('mob-ticket-badge');
+      if (count > 0) {
+        navBadge.textContent = count;
+        navBadge.classList.remove('hidden');
+        mobBadge.textContent = count;
+        mobBadge.classList.remove('hidden');
+      } else {
+        navBadge.classList.add('hidden');
+        mobBadge.classList.add('hidden');
+      }
+    }
+
+    function updateProfileStats() {
+      document.getElementById('stat-tickets-count').textContent = state.userTickets.length;
+      const hosted = state.events.filter(e => !DEFAULT_EVENTS.some(d => d.id === e.id)).length;
+      document.getElementById('stat-events-count').textContent = hosted;
+    }
+
+    // ==================== 5. NAVIGATION & UI ROUTING ====================
+    window.navigateTo = function(view) {
+      state.currentView = view;
+      const sections = ['view-discover', 'view-event-detail', 'view-create', 'view-tickets', 'view-profile', 'view-cricket'];
+      sections.forEach(id => document.getElementById(id).classList.add('hidden'));
+
+      if (view === 'meetups') {
+        state.onlyMeetups = true;
+        document.getElementById('view-discover').classList.remove('hidden');
+        document.getElementById('discover-section-title').textContent = 'Regional Meetups & VIP Social Connections';
+        renderEventsGrid();
+      } else if (view === 'discover') {
+        state.onlyMeetups = false;
+        document.getElementById('view-discover').classList.remove('hidden');
+        document.getElementById('discover-section-title').textContent = 'Christmas to New Year Festive Schedule (Dec 20 – Jan 1)';
+        renderEventsGrid();
+      } else if (view === 'detail') {
+        document.getElementById('view-event-detail').classList.remove('hidden');
+      } else if (view === 'create') {
+        document.getElementById('view-create').classList.remove('hidden');
+      } else if (view === 'tickets') {
+        document.getElementById('view-tickets').classList.remove('hidden');
+        renderMyTickets();
+      } else if (view === 'profile') {
+        document.getElementById('view-profile').classList.remove('hidden');
+        updateProfileStats();
+      } else if (view === 'cricket') {
+        document.getElementById('view-cricket').classList.remove('hidden');
+        renderCricketHub();
+      }
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const target = btn.getAttribute('data-nav');
+        if (target === view) {
+          btn.className = 'nav-btn px-3.5 py-2 rounded-xl text-xs font-bold transition-all bg-amber-500 text-black';
+        } else {
+          btn.className = 'nav-btn px-3.5 py-2 rounded-xl text-xs font-medium text-zinc-300 hover:text-white transition-all';
+        }
+      });
+
+      document.querySelectorAll('.mob-nav-btn').forEach(btn => {
+        const target = btn.getAttribute('data-mob-nav');
+        if (target === view) {
+          btn.classList.remove('text-zinc-400');
+          btn.classList.add('text-amber-400');
+        } else {
+          btn.classList.remove('text-amber-400');
+          btn.classList.add('text-zinc-400');
+        }
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    // ==================== 6. DISCOVERY GRID & FILTERING ====================
+    window.setPhaseFilter = function(phase) {
+      state.phaseFilter = phase;
+      document.querySelectorAll('.phase-pill').forEach(pill => {
+        if (pill.getAttribute('data-phase') === phase) {
+          pill.className = 'phase-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-rose-600 text-white transition-all';
+        } else {
+          pill.className = 'phase-pill shrink-0 px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-zinc-950 text-zinc-300 hover:text-white border border-white/5 transition-all';
+        }
+      });
+      renderEventsGrid();
+    };
+
+    window.setRegionFilter = function(region) {
+      state.regionFilter = region;
+      document.querySelectorAll('.region-pill').forEach(pill => {
+        if (pill.getAttribute('data-region') === region) {
+          pill.className = 'region-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-amber-500 text-black transition-all';
+        } else {
+          pill.className = 'region-pill shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-zinc-900 text-zinc-300 border border-white/10 hover:border-amber-500/50 transition-all';
+        }
+      });
+      renderEventsGrid();
+    };
+
+    window.renderEventsGrid = function() {
+      const grid = document.getElementById('events-grid');
+      if (!grid) return;
+      const query = (document.getElementById('event-search-input')?.value || '').toLowerCase().trim();
+
+      const filtered = state.events.filter(ev => {
+        const matchesRegion = state.regionFilter === 'All' || ev.region === state.regionFilter;
+        const matchesPhase = state.phaseFilter === 'All Season' || ev.phase === state.phaseFilter;
+        const matchesMeetup = !state.onlyMeetups || ev.category === 'Regional Meetup' || ev.category === 'VIP Gala';
+        const matchesQuery = !query ||
+          ev.title.toLowerCase().includes(query) ||
+          ev.venue.toLowerCase().includes(query) ||
+          ev.region.toLowerCase().includes(query) ||
+          (ev.phase || '').toLowerCase().includes(query) ||
+          ev.description.toLowerCase().includes(query);
+        return matchesRegion && matchesPhase && matchesMeetup && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full glass-panel rounded-3xl p-10 text-center space-y-3">
+            <i class="fa-solid fa-calendar-xmark text-3xl text-zinc-500"></i>
+            <h4 class="font-display text-lg font-bold text-white">No festive events matched your filter</h4>
+            <p class="text-xs sm:text-sm text-zinc-400">Try selecting "All Season" and "All Regions" to view the full Dec 20 – Jan 1 lineup.</p>
+            <button onclick="setRegionFilter('All'); setPhaseFilter('All Season'); document.getElementById('event-search-input').value=''; renderEventsGrid();" class="px-4 py-2 rounded-xl bg-amber-500 text-black font-bold text-xs">
+              Reset Festive Filters
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(ev => {
+        const minPrice = Math.min(...ev.tiers.map(t => t.price));
+        return `
+          <article onclick="openEventDetail('${ev.id}')" class="group cursor-pointer rounded-3xl overflow-hidden bg-cardbg border border-white/10 hover:border-amber-500/50 transition-all duration-300 flex flex-col justify-between shadow-lg hover:-translate-y-1">
+            <div>
+              <div class="relative h-44 bg-gradient-to-br ${ev.accentGradient || 'from-amber-600 via-zinc-900 to-black'} p-5 flex flex-col justify-between overflow-hidden">
+                <div class="flex items-center justify-between gap-2 z-10">
+                  <span class="px-3 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-black/60 backdrop-blur-md text-amber-300 border border-amber-400/30">
+                    ${ev.badge || ev.region + ' Region'}
+                  </span>
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-500 text-black">
+                    ${ev.category}
+                  </span>
+                </div>
+
+                <div class="z-10">
+                  <div class="text-[11px] font-semibold text-white/80 uppercase tracking-wider">${ev.organizer}</div>
+                  <h4 class="font-display text-lg font-extrabold text-white line-clamp-2 leading-snug mt-0.5 group-hover:text-amber-300 transition-colors">
+                    ${ev.title}
+                  </h4>
+                </div>
+              </div>
+
+              <div class="p-5 space-y-3">
+                <div class="space-y-1.5 text-xs text-zinc-300">
+                  <div class="flex items-center gap-2">
+                    <i class="fa-regular fa-calendar text-amber-400 w-4"></i>
+                    <span>${ev.date}</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-emerald-400 w-4"></i>
+                    <span class="line-clamp-1">${ev.venue}</span>
+                  </div>
+                </div>
+
+                <p class="text-xs text-zinc-400 line-clamp-2 leading-relaxed">
+                  ${ev.description}
+                </p>
+              </div>
+            </div>
+
+            <div class="px-5 py-4 bg-zinc-950/60 border-t border-white/5 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] uppercase text-zinc-400 block">Tickets From</span>
+                <span class="font-display text-base font-extrabold text-amber-400">UGX ${minPrice.toLocaleString()}</span>
+              </div>
+              <span class="px-4 py-2 rounded-xl bg-amber-500/15 group-hover:bg-amber-500 text-amber-300 group-hover:text-black font-bold text-xs transition-all">
+                Select Tickets <i class="fa-solid fa-arrow-right ml-1"></i>
+              </span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    };
+
+    // ==================== 7. EVENT DETAIL & MULTI-TIER SELECTOR ====================
+    window.openEventDetail = function(eventId) {
+      const ev = state.events.find(item => item.id === eventId);
+      if (!ev) return;
+
+      state.selectedEvent = ev;
+      state.ticketQuantities = {};
+      ev.tiers.forEach((t, idx) => {
+        state.ticketQuantities[t.id] = idx === 0 ? 1 : 0;
+      });
+
+      const container = document.getElementById('event-detail-container');
+      container.innerHTML = `
+        <div class="lg:col-span-7 space-y-6">
+          <div class="rounded-3xl overflow-hidden border border-white/10 bg-cardbg shadow-xl">
+            <div class="bg-gradient-to-br ${ev.accentGradient || 'from-amber-600 via-zinc-900 to-black'} p-6 sm:p-8 space-y-4">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-3 py-1 rounded-full text-xs font-extrabold uppercase bg-black/60 text-amber-300 border border-amber-400/30">
+                  ${ev.badge || ev.region + ' Region'}
+                </span>
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-rose-500 text-white">
+                  ${ev.ageRestriction || 'Strictly 18+'}
+                </span>
+              </div>
+
+              <div class="text-xs font-bold uppercase tracking-widest text-amber-200">${ev.organizer} PRESENTS</div>
+              <h1 class="font-display text-2xl sm:text-4xl font-extrabold text-white leading-tight">
+                ${ev.title}
+              </h1>
+              ${ev.subtitle ? `<p class="text-sm sm:text-base font-semibold text-amber-300">${ev.subtitle}</p>` : ''}
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="bg-zinc-900/90 p-4 rounded-2xl border border-white/5 flex items-start gap-3">
+                  <i class="fa-regular fa-calendar-days text-amber-400 text-lg mt-0.5"></i>
+                  <div>
+                    <div class="text-[11px] uppercase text-zinc-400 font-bold">Date &amp; Gates</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">${ev.date}</div>
+                  </div>
+                </div>
+                <div class="bg-zinc-900/90 p-4 rounded-2xl border border-white/5 flex items-start gap-3">
+                  <i class="fa-solid fa-map-pin text-emerald-400 text-lg mt-0.5"></i>
+                  <div>
+                    <div class="text-[11px] uppercase text-zinc-400 font-bold">Venue Location</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">${ev.venue}</div>
+                  </div>
+                </div>
+                ${ev.starring ? `
+                <div class="bg-zinc-900/90 p-4 rounded-2xl border border-white/5 flex items-start gap-3">
+                  <i class="fa-solid fa-microphone-lines text-rose-400 text-lg mt-0.5"></i>
+                  <div>
+                    <div class="text-[11px] uppercase text-zinc-400 font-bold">Starring Lineup</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">${ev.starring}</div>
+                  </div>
+                </div>` : ''}
+                ${ev.host ? `
+                <div class="bg-zinc-900/90 p-4 rounded-2xl border border-white/5 flex items-start gap-3">
+                  <i class="fa-solid fa-crown text-amber-400 text-lg mt-0.5"></i>
+                  <div>
+                    <div class="text-[11px] uppercase text-zinc-400 font-bold">Official Host</div>
+                    <div class="text-sm font-semibold text-white mt-0.5">${ev.host}</div>
+                  </div>
+                </div>` : ''}
+              </div>
+
+              <div class="space-y-2">
+                <h3 class="font-display text-lg font-bold text-white">About This Event &amp; Social Experience</h3>
+                <div class="text-sm text-zinc-300 leading-relaxed whitespace-pre-line bg-zinc-950/60 p-4 rounded-2xl border border-white/5">
+                  ${ev.description}
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-gradient-to-r from-emerald-950 via-zinc-900 to-amber-950/70 border border-emerald-500/40 p-5 space-y-4">
+                <div class="flex items-start gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-emerald-500 text-black flex items-center justify-center shrink-0 font-bold text-lg">
+                    <i class="fa-solid fa-sack-dollar"></i>
+                  </div>
+                  <div>
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300">Official Registration Fee Giveaway</span>
+                    <h4 class="font-display text-base sm:text-lg font-bold text-white mt-1">
+                      Win Back Your Registration Fees!
+                    </h4>
+                    <p class="text-xs text-zinc-300 mt-1 leading-relaxed">
+                      Nyash nyash babies, sugar mummies &amp; sugar daddies — come meet your dream partners! Register your attendance or purchase a pass via our official registration lines below for an automatic chance to win back your registration fees.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-white/10">
+                  <div>
+                    <div class="text-[10px] uppercase text-zinc-400 font-semibold">Official Registration &amp; Info Lines</div>
+                    <div class="font-mono text-base sm:text-lg font-extrabold text-amber-400">${ev.phone || '0781584457 / 0703897897'}</div>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button onclick="copyPhoneNumbers()" class="px-3.5 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-bold flex items-center gap-1.5 border border-white/10">
+                      <i class="fa-regular fa-copy text-amber-400"></i> Copy Number
+                    </button>
+                    <a href="https://wa.me/256781584457?text=Hello%20Greater%20Regions%20in%20Uganda!%20I%20am%20registering%20for%20${encodeURIComponent(ev.title)}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black text-xs font-extrabold flex items-center gap-1.5">
+                      <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp Direct
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="glass-panel rounded-3xl p-6 border border-amber-500/30 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Official Box Office</span>
+                <h3 class="font-display text-xl font-bold text-white">Select Your Tickets</h3>
+              </div>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-bold">
+                <i class="fa-solid fa-bolt mr-1"></i>Instant QR
+              </span>
+            </div>
+
+            <div class="space-y-3">
+              ${ev.tiers.map(tier => `
+                <div class="bg-zinc-900/90 border border-white/10 rounded-2xl p-4 flex items-center justify-between gap-3">
+                  <div class="space-y-0.5">
+                    <div class="font-bold text-sm text-white">${tier.name}</div>
+                    <div class="text-xs text-zinc-400">${tier.desc || 'Official event admission'}</div>
+                    <div class="font-display text-sm font-extrabold text-amber-400 pt-1">
+                      UGX ${tier.price.toLocaleString()}
+                    </div>
+                  </div>
+
+                  <div class="flex items-center gap-2.5 bg-zinc-950 p-1.5 rounded-xl border border-white/10 shrink-0">
+                    <button type="button" onclick="updateTierQty('${tier.id}', -1)" class="w-8 h-8 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-white font-bold flex items-center justify-center transition-colors">
+                      -
+                    </button>
+                    <span id="qty-${tier.id}" class="w-6 text-center font-bold text-sm text-white">
+                      ${state.ticketQuantities[tier.id] || 0}
+                    </span>
+                    <button type="button" onclick="updateTierQty('${tier.id}', 1)" class="w-8 h-8 rounded-lg bg-amber-500 hover:bg-amber-400 text-black font-extrabold flex items-center justify-center transition-colors">
+                      +
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="border-t border-white/10 pt-4 space-y-4">
+              <div class="flex items-center justify-between">
+                <span class="text-sm text-zinc-400 font-medium">Total Amount (UGX)</span>
+                <span id="detail-subtotal" class="font-display text-2xl font-extrabold text-white">UGX 0</span>
+              </div>
+
+              <button onclick="openCheckoutModal()" class="w-full py-4 rounded-2xl gold-gradient text-black font-extrabold text-base shadow-lg shadow-amber-500/25 hover:brightness-110 active:scale-[0.99] transition-all flex items-center justify-center gap-2">
+                <i class="fa-solid fa-ticket"></i> Proceed to Checkout
+              </button>
+
+              <p class="text-[11px] text-center text-zinc-400">
+                Supports MTN MoMo, Airtel Money &amp; Visa/Mastercard • Instant Digital Ticket
+              </p>
+            </div>
+          </div>
+        </div>
+      `;
+
+      recalculateDetailSubtotal();
+      navigateTo('detail');
+    };
+
+    window.updateTierQty = function(tierId, delta) {
+      const current = state.ticketQuantities[tierId] || 0;
+      const next = Math.max(0, Math.min(20, current + delta));
+      state.ticketQuantities[tierId] = next;
+      const el = document.getElementById(`qty-${tierId}`);
+      if (el) el.textContent = next;
+      recalculateDetailSubtotal();
+    };
+
+    function recalculateDetailSubtotal() {
+      if (!state.selectedEvent) return 0;
+      let total = 0;
+      state.selectedEvent.tiers.forEach(t => {
+        const qty = state.ticketQuantities[t.id] || 0;
+        total += qty * t.price;
+      });
+      const subEl = document.getElementById('detail-subtotal');
+      if (subEl) subEl.textContent = `UGX ${total.toLocaleString()}`;
+      return total;
+    }
+
+    // ==================== 8. CHECKOUT & DIGITAL QR TICKET GENERATION ====================
+    window.openCheckoutModal = function() {
+      const total = recalculateDetailSubtotal();
+      if (total <= 0) {
+        showToast('Please select at least 1 ticket before proceeding.', 'warning');
+        return;
+      }
+
+      const ev = state.selectedEvent;
+      const lines = [];
+      ev.tiers.forEach(t => {
+        const qty = state.ticketQuantities[t.id] || 0;
+        if (qty > 0) {
+          lines.push(`
+            <div class="flex justify-between text-zinc-300">
+              <span>${qty}x ${t.name}</span>
+              <span class="font-semibold text-white">UGX ${(qty * t.price).toLocaleString()}</span>
+            </div>
+          `);
+        }
+      });
+
+      document.getElementById('checkout-summary').innerHTML = `
+        <div class="font-bold text-amber-400 text-sm mb-2">${ev.title}</div>
+        ${lines.join('')}
+        <div class="border-t border-white/10 pt-2 mt-2 flex justify-between text-sm font-extrabold text-white">
+          <span>Total Payable</span>
+          <span class="text-emerald-400">UGX ${total.toLocaleString()}</span>
+        </div>
+      `;
+
+      if (state.currentUser && state.currentUser.displayName) {
+        document.getElementById('chk-name').value = state.currentUser.displayName;
+      }
+
+      document.getElementById('checkout-modal').classList.remove('hidden');
+    };
+
+    window.closeCheckoutModal = function() {
+      document.getElementById('checkout-modal').classList.add('hidden');
+    };
+
+    window.selectPaymentMethod = function(method) {
+      state.selectedPaymentMethod = method;
+      document.querySelectorAll('.pay-method-btn').forEach(btn => {
+        if (btn.getAttribute('data-pay') === method) {
+          btn.className = 'pay-method-btn py-2.5 px-2 rounded-xl border border-amber-400 bg-amber-400/15 text-amber-300 font-bold text-xs flex flex-col items-center gap-1';
+        } else {
+          btn.className = 'pay-method-btn py-2.5 px-2 rounded-xl border border-white/10 bg-zinc-900 text-zinc-300 font-bold text-xs flex flex-col items-center gap-1';
+        }
+      });
+    };
+
+    window.processTicketPayment = async function() {
+      const holderName = document.getElementById('chk-name').value.trim();
+      const phone = document.getElementById('chk-phone').value.trim();
+
+      if (!holderName) {
+        showToast('Please enter the attendee full name for the ticket.', 'warning');
+        return;
+      }
+      if (!phone) {
+        showToast('Please enter your Uganda mobile number (e.g. 0781584457).', 'warning');
+        return;
+      }
+
+      const btn = document.getElementById('confirm-pay-btn');
+      btn.disabled = true;
+      btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Processing ${state.selectedPaymentMethod}...`;
+
+      await new Promise(r => setTimeout(r, 700));
+
+      const ev = state.selectedEvent;
+      const selectedTiers = [];
+      let totalAmount = 0;
+
+      ev.tiers.forEach(t => {
+        const qty = state.ticketQuantities[t.id] || 0;
+        if (qty > 0) {
+          selectedTiers.push({ name: t.name, qty, price: t.price });
+          totalAmount += qty * t.price;
+        }
+      });
+
+      const ticketCode = 'GRU-' + Math.random().toString(36).substring(2, 8).toUpperCase();
+      const ticketData = {
+        ticketCode,
+        eventId: ev.id,
+        eventTitle: ev.title,
+        eventDate: ev.date,
+        eventVenue: ev.venue,
+        region: ev.region,
+        holderName,
+        phone,
+        paymentMethod: state.selectedPaymentMethod,
+        tiers: selectedTiers,
+        totalAmount,
+        createdAt: Date.now()
+      };
+
+      try {
+        if (firebaseReady && state.currentUser) {
+          const ticketsCol = collection(db, 'artifacts', appId, 'users', state.currentUser.uid, 'tickets');
+          await addDoc(ticketsCol, ticketData);
+        }
+      } catch (err) {
+        console.warn('Firestore ticket write fallback:', err);
+      }
+
+      state.userTickets.unshift({ id: ticketCode, ...ticketData });
+      persistLocalState();
+      updateTicketBadges();
+      renderMyTickets();
+      updateProfileStats();
+      closeCheckoutModal();
+      showToast(`Payment confirmed! Ticket ${ticketCode} issued & entered in Fee Giveaway Draw.`, 'success');
+      navigateTo('tickets');
+
+      btn.disabled = false;
+      btn.innerHTML = `<i class="fa-solid fa-lock"></i> Pay &amp; Generate QR Ticket`;
+    };
+
+    function renderMyTickets() {
+      const container = document.getElementById('my-tickets-list');
+      if (!container) return;
+
+      if (state.userTickets.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full glass-panel rounded-3xl p-10 text-center space-y-4 border border-white/10">
+            <div class="w-16 h-16 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center text-2xl mx-auto">
+              <i class="fa-solid fa-ticket"></i>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white">No Tickets Purchased Yet</h3>
+            <p class="text-xs sm:text-sm text-zinc-400 max-w-md mx-auto">
+              Grab your Entry, VIP, Season, or Platinum pass for Greater Regions in Uganda events to unlock instant scannable QR passes and enter the registration fee giveaway draw!
+            </p>
+            <button onclick="navigateTo('discover')" class="px-6 py-3 rounded-2xl gold-gradient text-black font-extrabold text-sm">
+              Explore Upcoming Events
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = state.userTickets.map((t, index) => {
+        const tierSummary = t.tiers.map(item => `${item.qty}x ${item.name}`).join(', ');
+        return `
+          <div class="bg-cardbg border border-amber-500/30 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between">
+            <div class="p-5 sm:p-6 bg-gradient-to-r from-zinc-900 via-[#1d1811] to-zinc-900 space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-3 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-widest bg-amber-500 text-black">
+                  ADMIT ONE • ${t.region} REGION
+                </span>
+                <span class="font-mono text-xs font-bold text-emerald-400">${t.ticketCode}</span>
+              </div>
+              <h4 class="font-display text-lg font-extrabold text-white leading-snug">${t.eventTitle}</h4>
+              <div class="text-xs text-zinc-300 space-y-1">
+                <div><i class="fa-regular fa-calendar text-amber-400 mr-1.5"></i>${t.eventDate}</div>
+                <div><i class="fa-solid fa-location-dot text-emerald-400 mr-1.5"></i>${t.eventVenue}</div>
+              </div>
+            </div>
+
+            <div class="ticket-perforation border-t-2 border-dashed border-white/15 my-1"></div>
+
+            <div class="p-5 sm:p-6 flex items-center justify-between gap-4 bg-zinc-950/70">
+              <div class="space-y-2 text-xs">
+                <div>
+                  <span class="text-zinc-500 uppercase text-[10px] block">Pass Holder</span>
+                  <span class="font-bold text-white text-sm">${t.holderName}</span>
+                </div>
+                <div>
+                  <span class="text-zinc-500 uppercase text-[10px] block">Tier(s) &amp; Paid</span>
+                  <span class="font-semibold text-amber-300">${tierSummary}</span>
+                  <span class="block text-emerald-400 font-bold mt-0.5">UGX ${Number(t.totalAmount).toLocaleString()} (${t.paymentMethod})</span>
+                </div>
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 text-[10px] font-bold">
+                  <i class="fa-solid fa-check-circle"></i> Fee Giveaway Eligible
+                </div>
+              </div>
+
+              <div class="bg-white p-2.5 rounded-2xl shrink-0 shadow-md">
+                <div id="qr-canvas-${index}" class="w-24 h-24 flex items-center justify-center"></div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      state.userTickets.forEach((t, index) => {
+        const el = document.getElementById(`qr-canvas-${index}`);
+        if (el && typeof QRCode !== 'undefined') {
+          el.innerHTML = '';
+          new QRCode(el, {
+            text: `GREATER-REGIONS-UGANDA|${t.ticketCode}|${t.holderName}|${t.eventTitle}`,
+            width: 96,
+            height: 96,
+            colorDark: '#09090b',
+            colorLight: '#ffffff',
+            correctLevel: QRCode.CorrectLevel.M
+          });
+        }
+      });
+    }
+
+    // ==================== 9. ORGANIZER CREATE EVENT PORTAL ====================
+    window.handleCreateEvent = async function(e) {
+      e.preventDefault();
+      const title = document.getElementById('ce-title').value.trim();
+      const region = document.getElementById('ce-region').value;
+      const category = document.getElementById('ce-category').value;
+      const phase = document.getElementById('ce-phase')?.value || 'Pre-Christmas';
+      const date = document.getElementById('ce-date').value.trim();
+      const venue = document.getElementById('ce-venue').value.trim();
+      const organizer = document.getElementById('ce-organizer').value.trim();
+      const phone = document.getElementById('ce-phone').value.trim();
+      const description = document.getElementById('ce-description').value.trim();
+
+      const priceEntry = parseInt(document.getElementById('ce-price-entry').value, 10) || 20000;
+      const priceVip = parseInt(document.getElementById('ce-price-vip').value, 10) || 40000;
+      const priceTable = parseInt(document.getElementById('ce-price-table').value, 10) || 300000;
+
+      const btn = document.getElementById('ce-submit-btn');
+      btn.disabled = true;
+      btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin mr-1.5"></i> Publishing...`;
+
+      const newEvent = {
+        id: 'custom-' + Date.now(),
+        title,
+        region,
+        category,
+        phase,
+        date,
+        venue,
+        organizer,
+        phone,
+        description,
+        badge: `${region.toUpperCase()} • ${phase.toUpperCase()}`,
+        ageRestriction: 'Strictly 18+',
+        accentGradient: 'from-rose-700 via-amber-700 to-zinc-950',
+        createdBy: state.currentUser ? state.currentUser.uid : 'guest',
+        createdAt: Date.now(),
+        tiers: [
+          { id: 'entry', name: 'General Entry', price: priceEntry, desc: 'Standard event admission' },
+          { id: 'vip', name: 'VIP Pass', price: priceVip, desc: 'VIP lounge & priority access' },
+          { id: 'season_pass', name: 'Season Pass (All Christmas to New Year Events)', price: 250000, desc: 'VIP All-Access Dec 20, 2026 – Jan 1, 2027' },
+          { id: 'table', name: 'VIP Table', price: priceTable, desc: 'Reserved group table & service' }
+        ]
+      };
+
+      try {
+        if (firebaseReady && state.currentUser) {
+          const eventsCol = collection(db, 'artifacts', appId, 'public', 'data', 'events');
+          await addDoc(eventsCol, newEvent);
+        }
+      } catch (err) {
+        console.warn('Firestore event write fallback:', err);
+      }
+
+      state.events.unshift(newEvent);
+      persistLocalState();
+      renderEventsGrid();
+      updateProfileStats();
+      document.getElementById('create-event-form').reset();
+      document.getElementById('ce-phone').value = '0781584457 / 0703897897';
+      showToast('Your regional event is now live on GREATER REGIONS IN UGANDA!', 'success');
+      navigateTo('discover');
+
+      btn.disabled = false;
+      btn.innerHTML = `<i class="fa-solid fa-rocket mr-1.5"></i> Publish Live Event`;
+    };
+
+    // ==================== 10. LUGOGO CRICKET HUB LOGIC ====================
+    function formatOvers(balls) {
+      const ov = Math.floor(balls / 6);
+      const rem = balls % 6;
+      return `${ov}.${rem}`;
+    }
+
+    window.copyLugogoCoords = function() {
+      const coords = '0.3259° N, 32.6041° E — Lugogo Cricket Oval, Kampala, Uganda';
+      const temp = document.createElement('input');
+      temp.value = coords;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+      showToast('Copied Lugogo Cricket Oval GPS: 0.3259° N, 32.6041° E', 'success');
+    };
+
+    window.selectCricketMatch = function(matchId) {
+      state.activeCricketMatchId = matchId;
+      persistLocalState();
+      renderCricketHub();
+      showToast('Loaded match into Live Ball-by-Ball Scorer', 'info');
+    };
+
+    window.switchCricketInnings = function() {
+      const match = state.cricketMatches.find(m => m.id === state.activeCricketMatchId) || state.cricketMatches[0];
+      if (!match) return;
+      match.innings = match.innings === 1 ? 2 : 1;
+      match.status = 'LIVE';
+      persistLocalState();
+      renderCricketHub();
+      showToast(`Switched to Innings ${match.innings}`, 'info');
+    };
+
+    window.recordCricketBall = function(val) {
+      const match = state.cricketMatches.find(m => m.id === state.activeCricketMatchId) || state.cricketMatches[0];
+      if (!match) return;
+      match.status = 'LIVE';
+
+      const isInn1 = match.innings === 1;
+      if (val === 'W') {
+        if (isInn1) {
+          match.wicketsA = Math.min(10, match.wicketsA + 1);
+          match.ballsA += 1;
+        } else {
+          match.wicketsB = Math.min(10, match.wicketsB + 1);
+          match.ballsB += 1;
+        }
+      } else if (val === 'WD') {
+        if (isInn1) match.runsA += 1;
+        else match.runsB += 1;
+      } else {
+        const addRuns = Number(val) || 0;
+        if (isInn1) {
+          match.runsA += addRuns;
+          match.ballsA += 1;
+        } else {
+          match.runsB += addRuns;
+          match.ballsB += 1;
+        }
+      }
+
+      match.recentBalls = [...(match.recentBalls || []).slice(-6), String(val)];
+      persistLocalState();
+      renderCricketHub();
+    };
+
+    window.handleAddCricketMatch = function(e) {
+      e.preventDefault();
+      const teamA = document.getElementById('cm-teamA').value.trim();
+      const teamB = document.getElementById('cm-teamB').value.trim();
+      const date = document.getElementById('cm-date').value.trim();
+      const format = document.getElementById('cm-format').value;
+
+      const newMatch = {
+        id: 'LGO-M' + Math.floor(100 + Math.random() * 900),
+        teamA,
+        teamB,
+        date,
+        format,
+        status: 'UPCOMING',
+        innings: 1,
+        runsA: 0,
+        wicketsA: 0,
+        ballsA: 0,
+        runsB: 0,
+        wicketsB: 0,
+        ballsB: 0,
+        recentBalls: []
+      };
+
+      state.cricketMatches.unshift(newMatch);
+      state.activeCricketMatchId = newMatch.id;
+      persistLocalState();
+      document.getElementById('cricket-match-form').reset();
+      renderCricketHub();
+      showToast(`Added ${teamA} vs ${teamB} to Lugogo fixtures!`, 'success');
+    };
+
+    window.updateCricketBookingRate = function() {
+      const sel = document.getElementById('cb-facility');
+      const rate = Number(sel.options[sel.selectedIndex]?.dataset?.rate || 1500000);
+      document.getElementById('cb-cost-preview').textContent = `UGX ${rate.toLocaleString()}`;
+    };
+
+    window.handleCricketBooking = function(e) {
+      e.preventDefault();
+      const org = document.getElementById('cb-org').value.trim();
+      const sel = document.getElementById('cb-facility');
+      const facility = sel.value;
+      const cost = Number(sel.options[sel.selectedIndex]?.dataset?.rate || 1500000);
+      const date = document.getElementById('cb-date').value;
+      const slot = document.getElementById('cb-slot').value;
+
+      const conflict = state.cricketBookings.find(b => b.date === date && b.facility === facility && b.slot === slot);
+      if (conflict) {
+        showToast(`Slot already booked by ${conflict.org} on ${date} (${slot}).`, 'warning');
+        return;
+      }
+
+      const booking = {
+        id: 'LGO-BK-' + Math.floor(1000 + Math.random() * 9000),
+        org,
+        facility,
+        date,
+        slot,
+        cost
+      };
+
+      state.cricketBookings.unshift(booking);
+      persistLocalState();
+      document.getElementById('cricket-booking-form').reset();
+      updateCricketBookingRate();
+      renderCricketHub();
+      showToast(`Lugogo booking ${booking.id} confirmed for ${org}!`, 'success');
+    };
+
+    function renderCricketHub() {
+      const match = state.cricketMatches.find(m => m.id === state.activeCricketMatchId) || state.cricketMatches[0];
+      if (match) {
+        document.getElementById('cricket-live-match-title').textContent = `${match.teamA} vs ${match.teamB}`;
+        const isInn1 = match.innings === 1;
+        document.getElementById('cricket-batting-team').textContent = `Innings ${match.innings} • ${isInn1 ? match.teamA : match.teamB}`;
+        document.getElementById('cricket-score-display').textContent = `${isInn1 ? match.runsA : match.runsB}/${isInn1 ? match.wicketsA : match.wicketsB}`;
+        document.getElementById('cricket-overs-display').textContent = `${formatOvers(isInn1 ? match.ballsA : match.ballsB)} ov`;
+
+        const ballsEl = document.getElementById('cricket-recent-balls');
+        ballsEl.innerHTML = (match.recentBalls || []).length
+          ? match.recentBalls.map(b => {
+              const cls = b === '6'
+                ? 'bg-emerald-500 text-black'
+                : b === '4'
+                  ? 'bg-blue-600 text-white'
+                  : b === 'W'
+                    ? 'bg-rose-600 text-white'
+                    : 'bg-zinc-800 text-zinc-200 border border-white/10';
+              return `<span class="w-7 h-7 rounded-full text-xs font-black flex items-center justify-center ${cls}">${b}</span>`;
+            }).join('')
+          : `<span class="text-xs text-zinc-500">Tap a score button to log deliveries</span>`;
+      }
+
+      const matchesList = document.getElementById('cricket-matches-list');
+      if (matchesList) {
+        matchesList.innerHTML = state.cricketMatches.map(m => `
+          <div class="bg-zinc-900/90 border ${m.id === state.activeCricketMatchId ? 'border-emerald-500/60' : 'border-white/10'} rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded text-[10px] font-extrabold uppercase ${m.status === 'LIVE' ? 'bg-rose-600 text-white' : 'bg-zinc-800 text-amber-300'}">${m.status}</span>
+                <span class="text-xs text-zinc-400">${m.format} • ${m.date}</span>
+              </div>
+              <div class="font-display text-base font-bold text-white mt-1">${m.teamA} vs ${m.teamB}</div>
+              <div class="text-xs text-emerald-300 font-mono mt-0.5">
+                ${m.teamA}: ${m.runsA}/${m.wicketsA} (${formatOvers(m.ballsA)}) • ${m.teamB}: ${m.runsB}/${m.wicketsB} (${formatOvers(m.ballsB)})
+              </div>
+            </div>
+            <button onclick="selectCricketMatch('${m.id}')" class="px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500 text-emerald-300 hover:text-black font-bold text-xs transition-all shrink-0">
+              ${m.id === state.activeCricketMatchId ? 'Scoring Now' : 'Score Match'}
+            </button>
+          </div>
+        `).join('');
+      }
+
+      const bookingsList = document.getElementById('cricket-bookings-list');
+      if (bookingsList) {
+        bookingsList.innerHTML = state.cricketBookings.length
+          ? state.cricketBookings.map(b => `
+              <div class="bg-zinc-900/80 border border-white/5 rounded-xl p-3 flex items-center justify-between gap-2 text-xs">
+                <div>
+                  <div class="font-bold text-white">${b.org}</div>
+                  <div class="text-emerald-300 font-semibold">${b.facility} • ${b.date} (${b.slot})</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="font-mono font-bold text-amber-400">UGX ${Number(b.cost).toLocaleString()}</div>
+                  <div class="text-[10px] text-zinc-500">${b.id}</div>
+                </div>
+              </div>
+            `).join('')
+          : `<div class="text-xs text-zinc-500">No bookings yet.</div>`;
+      }
+    }
+
+    // ==================== 11. AUTH MODAL HANDLERS ====================
+    window.openAuthModal = function() {
+      document.getElementById('auth-modal').classList.remove('hidden');
+    };
+
+    window.closeAuthModal = function() {
+      document.getElementById('auth-modal').classList.add('hidden');
+    };
+
+    window.switchAuthTab = function(mode) {
+      state.authMode = mode;
+      const nameField = document.getElementById('auth-name-field');
+      const modalTitle = document.getElementById('auth-modal-title');
+      const submitBtn = document.getElementById('auth-submit-btn');
+      const tabSignIn = document.getElementById('tab-signin');
+      const tabSignUp = document.getElementById('tab-signup');
+
+      if (mode === 'signup') {
+        nameField.classList.remove('hidden');
+        modalTitle.textContent = 'Join Greater Regions in Uganda';
+        submitBtn.textContent = 'Create Free Account';
+        tabSignUp.className = 'py-2 rounded-lg text-xs font-bold bg-amber-500 text-black transition-all';
+        tabSignIn.className = 'py-2 rounded-lg text-xs font-bold text-zinc-400 hover:text-white transition-all';
+      } else {
+        nameField.classList.add('hidden');
+        modalTitle.textContent = 'Welcome Back';
+        submitBtn.textContent = 'Sign In to Account';
+        tabSignIn.className = 'py-2 rounded-lg text-xs font-bold bg-amber-500 text-black transition-all';
+        tabSignUp.className = 'py-2 rounded-lg text-xs font-bold text-zinc-400 hover:text-white transition-all';
+      }
+    };
+
+    window.handleEmailAuth = async function(e) {
+      e.preventDefault();
+      if (!firebaseReady) {
+        showToast('Authentication service unavailable in standalone preview.', 'warning');
+        return;
+      }
+
+      const email = document.getElementById('auth-email').value.trim();
+      const password = document.getElementById('auth-password').value;
+      const name = document.getElementById('auth-name').value.trim();
+
+      try {
+        if (state.authMode === 'signup') {
+          const cred = await createUserWithEmailAndPassword(auth, email, password);
+          if (name) {
+            await updateProfile(cred.user, { displayName: name });
+          }
+          showToast('Account created! Welcome to Greater Regions in Uganda.', 'success');
+        } else {
+          await signInWithEmailAndPassword(auth, email, password);
+          showToast('Signed in successfully!', 'success');
+        }
+        closeAuthModal();
+      } catch (err) {
+        showToast(err.message.replace('Firebase: ', ''), 'error');
+      }
+    };
+
+    window.handleGoogleSignIn = async function() {
+      if (!firebaseReady) {
+        showToast('Google Sign-In requires Firebase configuration.', 'warning');
+        return;
+      }
+      try {
+        const provider = new GoogleAuthProvider();
+        await signInWithPopup(auth, provider);
+        closeAuthModal();
+        showToast('Signed in with Google!', 'success');
+      } catch (err) {
+        showToast(err.message.replace('Firebase: ', ''), 'error');
+      }
+    };
+
+    window.handleSignOut = async function() {
+      if (!firebaseReady) return;
+      try {
+        await signOut(auth);
+        await signInAnonymously(auth);
+        showToast('Signed out of account.', 'info');
+      } catch (err) {
+        console.error(err);
+      }
+    };
+
+    // ==================== 12. UTILITIES (CLIPBOARD, TOAST, COUNTDOWN) ====================
+    window.copyPhoneNumbers = function() {
+      const text = '0781584457 / 0703897897';
+      const tempInput = document.createElement('input');
+      tempInput.value = text;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+      showToast('Copied registration numbers: 0781584457 / 0703897897', 'success');
+    };
+
+    window.showToast = function(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const colors = {
+        success: 'border-emerald-500/50 bg-zinc-950 text-emerald-300',
+        warning: 'border-amber-500/50 bg-zinc-950 text-amber-300',
+        error: 'border-rose-500/50 bg-zinc-950 text-rose-300',
+        info: 'border-white/20 bg-zinc-950 text-white'
+      };
+      const icons = {
+        success: 'fa-circle-check text-emerald-400',
+        warning: 'fa-triangle-exclamation text-amber-400',
+        error: 'fa-circle-exclamation text-rose-400',
+        info: 'fa-circle-info text-amber-400'
+      };
+
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto p-3.5 rounded-2xl border ${colors[type]} shadow-2xl flex items-center gap-3 text-xs sm:text-sm font-medium transition-all duration-300`;
+      toast.innerHTML = `
+        <i class="fa-solid ${icons[type]} text-base shrink-0"></i>
+        <span class="flex-1">${message}</span>
+      `;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(-8px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 4000);
+    };
+
+    function startCountdownTimer() {
+      const kickoffDate = new Date('December 20, 2026 16:00:00 GMT+0300').getTime();
+      const newYearDate = new Date('January 1, 2027 00:00:00 GMT+0300').getTime();
+      setInterval(() => {
+        const now = Date.now();
+        const isKickoffPassed = now >= kickoffDate;
+        const targetDate = isKickoffPassed ? newYearDate : kickoffDate;
+        const labelEl = document.getElementById('countdown-label');
+        if (labelEl) {
+          labelEl.innerHTML = isKickoffPassed
+            ? `<i class="fa-solid fa-fireworks mr-1.5"></i>Countdown to New Year 2027 Finale (Jan 1)`
+            : `<i class="fa-solid fa-sparkles mr-1.5"></i>Countdown to Christmas Kickoff (Dec 20)`;
+        }
+        const diff = Math.max(0, targetDate - now);
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / 1000 / 60) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        const dEl = document.getElementById('cd-days');
+        if (dEl) {
+          dEl.textContent = String(days).padStart(2, '0');
+          document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+          document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+          document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+        }
+      }, 1000);
+    }
+
+    // Boot Application
+    window.addEventListener('DOMContentLoaded', () => {
+      startCountdownTimer();
+      initAuthAndData();
+    });
+  </script>
+</body>
+</html>
